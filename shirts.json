@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T18:24:53+00:00",
- "count": 989,
+ "generated": "2026-11-29T18:52:09+00:00",
+ "count": 976,
  "stores_ok": [
   "Cowtown",
   "Garage Skateshop",
@@ -385,18 +385,6 @@
    "off": 59,
    "image": "https://cdn.shopify.com/s/files/1/0376/9217/products/flowerstee.jpg?v=1673129077",
    "url": "https://www.furnaceskate.com/products/mixed-flowers-tee-black?variant=42022337642680",
-   "also_at": []
-  },
-  {
-   "id": "thepremierstore.com:7841593458753",
-   "store": "Premier",
-   "title": "Ishod T-Shirt",
-   "vendor": "Nike SB",
-   "price": 24.0,
-   "was": 55.0,
-   "off": 56,
-   "image": "https://cdn.shopify.com/s/files/1/0563/1361/files/2-2-26-NikeSBIshodWairTeeGrey-1.jpg?v=1772828153",
-   "url": "https://thepremierstore.com/products/ishod-t-shirt-2?variant=43647422627905",
    "also_at": []
   },
   {
@@ -1167,30 +1155,6 @@
    "off": 50,
    "image": "https://cdn.shopify.com/s/files/1/0736/4771/files/nike-sb-charcoal-dunk-tee-white-hv2195-100.png?v=1764124566",
    "url": "https://www.plaskateboarding.com/products/nike-sb-charcoal-dunk-tee-white-hv2195-100?variant=46225299505310",
-   "also_at": []
-  },
-  {
-   "id": "www.plaskateboarding.com:8476810608798",
-   "store": "PLA Skate",
-   "title": "MALBON BERMUDA SPORT UTILITY TEE - BLACK",
-   "vendor": "Malbon",
-   "price": 34.0,
-   "was": 68.0,
-   "off": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0736/4771/files/malbon-bermuda-sport-utility-tee-black-m-9705-blk.jpg?v=1761167448",
-   "url": "https://www.plaskateboarding.com/products/malbon-bermuda-sport-utility-tee-black-m-9705-blk?variant=46096919167134",
-   "also_at": []
-  },
-  {
-   "id": "www.plaskateboarding.com:8476810739870",
-   "store": "PLA Skate",
-   "title": "MALBON BERMUDA SPORT UTILITY TEE - IVORY",
-   "vendor": "Malbon",
-   "price": 34.0,
-   "was": 68.0,
-   "off": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0736/4771/files/malbon-bermuda-sport-utility-tee-ivory-m-9705-ivy.jpg?v=1761167364",
-   "url": "https://www.plaskateboarding.com/products/malbon-bermuda-sport-utility-tee-ivory-m-9705-ivy?variant=46096921198750",
    "also_at": []
   },
   {
@@ -2383,18 +2347,6 @@
    "also_at": []
   },
   {
-   "id": "www.directiveboardshop.com:8581769724039",
-   "store": "Directive",
-   "title": "Dime Crashed T-Shirt - Ash",
-   "vendor": "Dime",
-   "price": 25.0,
-   "was": 45.0,
-   "off": 44,
-   "image": "https://cdn.shopify.com/s/files/1/0357/2491/8919/files/dimecrushedtshirtash.png?v=1779492426",
-   "url": "https://www.directiveboardshop.com/products/dime-crushed-t-shirt-ash?variant=44710866911367",
-   "also_at": []
-  },
-  {
    "id": "familiaskate.com:10727888159032",
    "store": "Familia",
    "title": "SCI-FI CORPORATE AESTHETICS TEE",
@@ -2419,18 +2371,6 @@
    "also_at": []
   },
   {
-   "id": "thepremierstore.com:7803214757953",
-   "store": "Premier",
-   "title": "Break T-Shirt",
-   "vendor": "Civilist",
-   "price": 32.0,
-   "was": 55.0,
-   "off": 42,
-   "image": "https://cdn.shopify.com/s/files/1/0563/1361/files/2-24-26-CivilistBarsTeePurple-1.jpg?v=1771963337",
-   "url": "https://thepremierstore.com/products/break-t-shirt?variant=43584160038977",
-   "also_at": []
-  },
-  {
    "id": "coureurgoods.com:9648916168959",
    "store": "Coureur Goods",
    "title": "Nike SB Black Yuto Horigome Air Force 1 Skate Tee",
@@ -2440,18 +2380,6 @@
    "off": 42,
    "image": "https://cdn.shopify.com/s/files/1/0594/3915/3321/files/nike-sb-black-yuto-horigome-air-force-1-skate-tee-tees-nike-sb-957637.jpg?v=1787523857",
    "url": "https://coureurgoods.com/products/nike-sb-black-yuto-horigome-air-force-1-skate-tee?variant=49074694258943",
-   "also_at": []
-  },
-  {
-   "id": "www.directiveboardshop.com:8238668021895",
-   "store": "Directive",
-   "title": "Limosine West Park T-Shirt - Black",
-   "vendor": "Limosine",
-   "price": 26.0,
-   "was": 44.0,
-   "off": 41,
-   "image": "https://cdn.shopify.com/s/files/1/0357/2491/8919/files/westparkshirt.png?v=1760464232",
-   "url": "https://www.directiveboardshop.com/products/limosine-west-park-t-shirt-black?variant=43319858364551",
    "also_at": []
   },
   {
@@ -2827,18 +2755,6 @@
    "also_at": []
   },
   {
-   "id": "wearecivil.com:9957040259360",
-   "store": "Civil",
-   "title": "Polar Skate Club Tee - Light Blue",
-   "vendor": "Polar",
-   "price": 29.99,
-   "was": 50.0,
-   "off": 40,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/Polar-Skate-Co-SU25-Tee-Polar-Skate-Club-Light-Blue-2.png?v=1748454494",
-   "url": "https://wearecivil.com/products/polar-skate-club-tee-light-blue?variant=50217246490912",
-   "also_at": []
-  },
-  {
    "id": "wearecivil.com:9353053798688",
    "store": "Civil",
    "title": "Nike SB Panther Tee",
@@ -2932,18 +2848,6 @@
    "off": 39,
    "image": "https://cdn.shopify.com/s/files/1/0376/9217/files/globe.jpg?v=1740701258",
    "url": "https://www.furnaceskate.com/products/globe-t-shirt?variant=50916685414584",
-   "also_at": []
-  },
-  {
-   "id": "www.drifthouse.com:9355420238079",
-   "store": "Drifthouse",
-   "title": "Mahi Surface Classic Tee",
-   "vendor": "Salty Crew",
-   "price": 19.99,
-   "was": 32.95,
-   "off": 39,
-   "image": "https://cdn.shopify.com/s/files/1/0619/5347/4815/files/25035082_DOL_BACK_1445x_0b364398-2532-4d13-9836-9ec36fc6aa7b.webp?v=1776186361",
-   "url": "https://www.drifthouse.com/products/salty-crew-mahi-surface-classic-tee-dusty-olive?variant=48120373510399",
    "also_at": []
   },
   {
@@ -7950,18 +7854,6 @@
    ]
   },
   {
-   "id": "extrabutterny.com:8680985362615",
-   "store": "Extra Butter",
-   "title": "L/AB c/o Off-White\u2122 Mens Off Active Tee",
-   "vendor": "L/AB c/o Off-White\u2122",
-   "price": 52.5,
-   "was": 75.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/LABF26T079-100-2.jpg?v=1793029325",
-   "url": "https://extrabutterny.com/products/off-white-mens-off-active-shortsleeve-tee-labf26t079-100?variant=48908471271607",
-   "also_at": []
-  },
-  {
    "id": "extrabutterny.com:8621491323063",
    "store": "Extra Butter",
    "title": "Anti Social Social Club Mens Glow In The Dark Tee",
@@ -8127,30 +8019,16 @@
    "also_at": []
   },
   {
-   "id": "extrabutterny.com:8680984936631",
-   "store": "Extra Butter",
-   "title": "L/AB c/o Off-White\u2122 Mens Diag Short Sleeve Tee",
-   "vendor": "L/AB c/o Off-White\u2122",
-   "price": 38.5,
-   "was": 55.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/LABF26T054-100-1.jpg?v=1785869699",
-   "url": "https://extrabutterny.com/products/off-white-mens-diag-shortsleeve-tee-labf26t054-100?variant=48908469862583",
-   "also_at": []
-  },
-  {
-   "id": "extrabutterny.com:8681745678519",
+   "id": "extrabutterny.com:8681745645751",
    "store": "Extra Butter",
    "title": "Anti Social Social Club x Dickies Mens Logo Tee",
    "vendor": "Anti Social Social Club",
    "price": 38.5,
    "was": 55.0,
    "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/ASSCDICKIES07-1.jpg?v=1785448029",
-   "url": "https://extrabutterny.com/products/anti-social-social-club-x-dickies-mens-logo-tee-asscdickies07?variant=48911821963447",
-   "also_at": [
-    "Extra Butter"
-   ]
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/ASSCDICKIES06-1.jpg?v=1785448519",
+   "url": "https://extrabutterny.com/products/anti-social-social-club-x-dickies-mens-logo-tee-asscdickies06?variant=48911821832375",
+   "also_at": []
   },
   {
    "id": "extrabutterny.com:8622722875575",
@@ -8970,18 +8848,6 @@
    "also_at": []
   },
   {
-   "id": "wearecivil.com:10562638676256",
-   "store": "Civil",
-   "title": "Dime Classic Small Logo T-Shirt - Black",
-   "vendor": "Dime",
-   "price": 29.99,
-   "was": 42.0,
-   "off": 29,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/TSHIRTS_FA26D1_CLASSICS_BLACK_PRODUCT.webp?v=1787604679",
-   "url": "https://wearecivil.com/products/dime-classic-small-logo-t-shirt-black?variant=52243012092192",
-   "also_at": []
-  },
-  {
    "id": "wearecivil.com:10334464016672",
    "store": "Civil",
    "title": "Dime Glo Dime Sun T-Shirt - White",
@@ -9027,18 +8893,6 @@
    "off": 29,
    "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/SHIRTS_SP26_SMALLOGO_CANYONBROWN_PRODUCT.png?v=1774290748",
    "url": "https://wearecivil.com/products/dime-classic-small-logo-tee-canyon-brown?variant=51370746446112",
-   "also_at": []
-  },
-  {
-   "id": "wearecivil.com:10243151397152",
-   "store": "Civil",
-   "title": "Dime Snackman Dealer Tee - Chocolate",
-   "vendor": "Dime",
-   "price": 29.99,
-   "was": 42.0,
-   "off": 29,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/SHIRTS_SP26_DEALER_CHOCOLATE_PRODUCT.png?v=1774289418",
-   "url": "https://wearecivil.com/products/dime-snackman-dealer-tee-chocolate?variant=51370689986848",
    "also_at": []
   },
   {
@@ -10383,18 +10237,6 @@
    "off": 20,
    "image": "https://cdn.shopify.com/s/files/1/0736/4771/files/stussy-block-sport-tee-olive.png?v=1789421635",
    "url": "https://www.plaskateboarding.com/products/stussy-block-sport-tee-olive?variant=48271171649694",
-   "also_at": []
-  },
-  {
-   "id": "www.plaskateboarding.com:8883438157982",
-   "store": "PLA Skate",
-   "title": "STUSSY BLOCK SPORT TEE - BLACK",
-   "vendor": "Stussy",
-   "price": 40.0,
-   "was": 50.0,
-   "off": 20,
-   "image": "https://cdn.shopify.com/s/files/1/0736/4771/files/stussy-block-sport-tee-black.png?v=1789421592",
-   "url": "https://www.plaskateboarding.com/products/stussy-block-sport-tee-black?variant=48271164375198",
    "also_at": []
   },
   {
