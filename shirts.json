@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T19:13:13+00:00",
- "count": 571,
+ "generated": "2026-12-05T18:58:00+00:00",
+ "count": 568,
  "stores_ok": [
   "Cowtown",
   "Garage Skateshop",
@@ -1238,18 +1238,6 @@
    "also_at": []
   },
   {
-   "id": "extrabutterny.com:8622730051767",
-   "store": "Extra Butter",
-   "title": "Fear of God ESSENTIALS x Inglewood x All Star Weekend '26 90s Tee",
-   "vendor": "Fear of God ESSENTIALS",
-   "price": 45.0,
-   "was": 90.0,
-   "off": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/125IW262204F-1.jpg?v=1784843522",
-   "url": "https://extrabutterny.com/products/fear-of-god-essentials-x-inglewood-x-all-star-weekend-26-90s-tee-125iw262204f?variant=48754988875959",
-   "also_at": []
-  },
-  {
    "id": "extrabutterny.com:8537596264631",
    "store": "Extra Butter",
    "title": "Jungles Mens Slouch Tee",
@@ -1326,19 +1314,16 @@
    ]
   },
   {
-   "id": "extrabutterny.com:8154241663159",
+   "id": "extrabutterny.com:8154241401015",
    "store": "Extra Butter",
    "title": "Nike Mens Sportswear Max90 Tee",
    "vendor": "Nike",
    "price": 20.0,
    "was": 40.0,
    "off": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/HQ9256-406-1.jpg?v=1753129911",
-   "url": "https://extrabutterny.com/products/nike-mens-sportswear-max90-tee-hq9256-406?variant=45025185792183",
-   "also_at": [
-    "Extra Butter",
-    "Extra Butter"
-   ]
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/HQ9256-100-1_afcc1122-aae7-4f20-9987-63f169dd3c86.jpg?v=1752174726",
+   "url": "https://extrabutterny.com/products/nike-mens-sportswear-max90-tee-hq9256-100?variant=45025185267895",
+   "also_at": []
   },
   {
    "id": "www.lapstoneandhammer.com:8307685589049",
@@ -1362,18 +1347,6 @@
    "off": 50,
    "image": "https://cdn.shopify.com/s/files/1/0852/0048/files/PMAA109S26JER008-1.jpg?v=1784233429",
    "url": "https://www.lapstoneandhammer.com/products/pmaa109s26jer008_black-red?variant=45740408930361",
-   "also_at": []
-  },
-  {
-   "id": "www.lapstoneandhammer.com:8232692351033",
-   "store": "Lapstone and Hammer",
-   "title": "DEFINITELY HEAVYWEIGHT T-SHIRT - FADED BLACK",
-   "vendor": "PLEASURES",
-   "price": 35.0,
-   "was": 70.0,
-   "off": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0852/0048/files/P26OA002-1.jpg?v=1776892066",
-   "url": "https://www.lapstoneandhammer.com/products/p26oa002_faded-black?variant=45702498484281",
    "also_at": []
   },
   {
@@ -2270,18 +2243,6 @@
    "off": 40,
    "image": "https://cdn.shopify.com/s/files/1/0548/9436/2813/files/AURORA_DC7817-011_PHSYM001-2000.jpg?v=1791494285",
    "url": "https://www.stardustskateshop.com/products/nike-sb-small-logo-skate-t-shirt-black-dc7817-011?variant=47449400672468",
-   "also_at": []
-  },
-  {
-   "id": "www.stardustskateshop.com:8861477994708",
-   "store": "Stardust",
-   "title": "Nike SB Small Logo T-Shirt Pistachio Frost / White",
-   "vendor": "Nike SB",
-   "price": 21.0,
-   "was": 35.0,
-   "off": 40,
-   "image": "https://cdn.shopify.com/s/files/1/0548/9436/2813/files/AURORA_DC7817-384_PHSFM001-2000_1aa326cb-5f01-4c8a-9d1e-87ef8c7362e5.jpg?v=1751300682",
-   "url": "https://www.stardustskateshop.com/products/nike-sb-small-logo-t-shirt-pistachio-frost-white?variant=46447055405268",
    "also_at": []
   },
   {
