@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T18:54:51+00:00",
- "count": 567,
+ "generated": "2026-12-07T23:59:51+00:00",
+ "count": 558,
  "stores_ok": [
   "Cowtown",
   "Garage Skateshop",
@@ -1728,6 +1728,30 @@
    "also_at": []
   },
   {
+   "id": "wearecivil.com:9391352381728",
+   "store": "Civil",
+   "title": "Pop Trading Trading Tee - Loden Green",
+   "vendor": "Pop Trading Co.",
+   "price": 39.99,
+   "was": 75.0,
+   "off": 47,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/PopTradingTee1.jpg?v=1716400582",
+   "url": "https://wearecivil.com/products/pop-trading-trading-tee-loden-green?variant=48551693025568",
+   "also_at": []
+  },
+  {
+   "id": "wearecivil.com:9353067790624",
+   "store": "Civil",
+   "title": "Pop Pop This Head Tee",
+   "vendor": "Pop Trading Co.",
+   "price": 39.99,
+   "was": 75.0,
+   "off": 47,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/29.1pop-trading-company-ss24-drop-1-pop-this-head-t-shirt-heather-grey.jpg?v=1715311533",
+   "url": "https://wearecivil.com/products/pop-pop-this-head-tee?variant=48449420984608",
+   "also_at": []
+  },
+  {
    "id": "thepremierstore.com:7682633924673",
    "store": "Premier",
    "title": "Turbulence T-Shirt",
@@ -2618,18 +2642,6 @@
    "also_at": []
   },
   {
-   "id": "rosestreetskateshop.com:8476812312775",
-   "store": "Rose Street",
-   "title": "Sci-Fi Fantasy Pressure Points Tee White",
-   "vendor": "Sci-Fi Fantasy",
-   "price": 25.0,
-   "was": 39.0,
-   "off": 36,
-   "image": "https://cdn.shopify.com/s/files/1/0279/0889/8860/files/Sci-Fi-Fantasy-product-Rose-Street-Skateshop7.png?v=1756921755",
-   "url": "https://rosestreetskateshop.com/products/sci-fi-fantasy-pressure-points-tee-white?variant=45502544642247",
-   "also_at": []
-  },
-  {
    "id": "rosestreetskateshop.com:8476812247239",
    "store": "Rose Street",
    "title": "Sci-Fi Fantasy Jerry Photo Tee White",
@@ -2764,6 +2776,18 @@
    "also_at": []
   },
   {
+   "id": "wearecivil.com:10213876924704",
+   "store": "Civil",
+   "title": "Polar Passing Resemblance LS Tee - Mignonette",
+   "vendor": "Polar",
+   "price": 44.99,
+   "was": 70.0,
+   "off": 36,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/Polar-Skate-Co-SP26-LS-Tee-Passing-Resemblance-Mignonette-1.png?v=1772141763",
+   "url": "https://wearecivil.com/products/polar-passing-resemblance-ls-tee-mignonette?variant=51270027247904",
+   "also_at": []
+  },
+  {
    "id": "wearecivil.com:10081125957920",
    "store": "Civil",
    "title": "Butter Terrain Tee - Black",
@@ -2845,30 +2869,6 @@
    "off": 34,
    "image": "https://cdn.shopify.com/s/files/1/0279/0889/8860/files/DontBelieveWhite_1512x_5fb2c26f-a0e3-46e6-bb7d-fabc55f20a19.webp?v=1780597065",
    "url": "https://rosestreetskateshop.com/products/frog-i-dont-believe-you-tee-white?variant=46622839570631",
-   "also_at": []
-  },
-  {
-   "id": "thepremierstore.com:7802821410881",
-   "store": "Premier",
-   "title": "Premium Eagle T-Shirt",
-   "vendor": "Anti Hero",
-   "price": 29.0,
-   "was": 44.0,
-   "off": 34,
-   "image": "https://cdn.shopify.com/s/files/1/0563/1361/files/2-24-26-AntiHeroEagleTeeBlack-1.jpg?v=1771949360",
-   "url": "https://thepremierstore.com/products/eagle-t-shirt-8?variant=43582430314561",
-   "also_at": []
-  },
-  {
-   "id": "wearecivil.com:10213876924704",
-   "store": "Civil",
-   "title": "Polar Passing Resemblance LS Tee - Mignonette",
-   "vendor": "Polar",
-   "price": 45.99,
-   "was": 70.0,
-   "off": 34,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/Polar-Skate-Co-SP26-LS-Tee-Passing-Resemblance-Mignonette-1.png?v=1772141763",
-   "url": "https://wearecivil.com/products/polar-passing-resemblance-ls-tee-mignonette?variant=51270027247904",
    "also_at": []
   },
   {
@@ -3172,18 +3172,6 @@
    "also_at": []
   },
   {
-   "id": "wearecivil.com:9353067790624",
-   "store": "Civil",
-   "title": "Pop Pop This Head Tee",
-   "vendor": "Pop Trading Co.",
-   "price": 49.99,
-   "was": 75.0,
-   "off": 33,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/29.1pop-trading-company-ss24-drop-1-pop-this-head-t-shirt-heather-grey.jpg?v=1715311533",
-   "url": "https://wearecivil.com/products/pop-pop-this-head-tee?variant=48449420984608",
-   "also_at": []
-  },
-  {
    "id": "timemachineskateshop.com:8664716673174",
    "store": "Time Machine",
    "title": "Creature Comic Book Relic Tee - Black",
@@ -3397,18 +3385,6 @@
    "off": 32,
    "image": "https://cdn.shopify.com/s/files/1/2729/9188/files/SPORTY_RICHNAUTICALTEE.png?v=1767731107",
    "url": "https://august-shop.com/products/sporty-rich-mens-nautical-t-shirt-white?variant=52872490615059",
-   "also_at": []
-  },
-  {
-   "id": "august-shop.com:10109619667219",
-   "store": "August",
-   "title": "August \"Moose Juice Guide Service\" 6.5oz Cotton T-Shirt (Cole)",
-   "vendor": "August",
-   "price": 34.0,
-   "was": 50.0,
-   "off": 32,
-   "image": "https://cdn.shopify.com/s/files/1/2729/9188/files/BWtee.jpg?v=1756926572",
-   "url": "https://august-shop.com/products/august-moose-juice-guide-service-6-5oz-cotton-t-shirt-cole?variant=52260935696659",
    "also_at": []
   },
   {
@@ -3736,18 +3712,6 @@
    "off": 31,
    "image": "https://cdn.shopify.com/s/files/1/0736/4771/files/frog-nothing-is-working-tee-silver.jpg?v=1732924579",
    "url": "https://www.plaskateboarding.com/products/frog-nothing-is-working-tee-silver?variant=44582716342430",
-   "also_at": []
-  },
-  {
-   "id": "rosestreetskateshop.com:8566259417287",
-   "store": "Rose Street",
-   "title": "Frog Lazy Sk8 Demon Tee Black",
-   "vendor": "Frog Skateboards",
-   "price": 25.0,
-   "was": 36.0,
-   "off": 31,
-   "image": "https://cdn.shopify.com/s/files/1/0279/0889/8860/files/Smkr-Tee-Black.jpg?v=1764975496",
-   "url": "https://rosestreetskateshop.com/products/frog-lazy-sk8-demon-tee-black?variant=45922824323271",
    "also_at": []
   },
   {
@@ -4207,18 +4171,6 @@
    "off": 30,
    "image": "https://cdn.shopify.com/s/files/1/0736/4771/files/hockey-paralysis-tee-moss.png?v=1760479643",
    "url": "https://www.plaskateboarding.com/products/hockey-paralysis-tee-moss?variant=46075756511390",
-   "also_at": []
-  },
-  {
-   "id": "www.plaskateboarding.com:8381695656094",
-   "store": "PLA Skate",
-   "title": "ANTI-HERO EAGLE TEE - BROWN",
-   "vendor": "Anti-Hero",
-   "price": 21.0,
-   "was": 30.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0736/4771/files/ANTI-HEROEAGLETEE-BROWN.jpg?v=1753830492",
-   "url": "https://www.plaskateboarding.com/products/anti-hero-eagle-tee-brown?variant=45832033632414",
    "also_at": []
   },
   {
@@ -4836,6 +4788,30 @@
    "also_at": []
   },
   {
+   "id": "wearecivil.com:10339035283744",
+   "store": "Civil",
+   "title": "Polar Contrast Tee Fill Logo - Ivory / Black",
+   "vendor": "Polar",
+   "price": 34.99,
+   "was": 50.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/Polar-Skate-Co-SU26-Contrast-Tee-Fill-Logo-Ivory-Black-1.png?v=1780009621",
+   "url": "https://wearecivil.com/products/polar-contrast-tee-fill-logo-ivory-black?variant=51752089059616",
+   "also_at": []
+  },
+  {
+   "id": "wearecivil.com:10066749456672",
+   "store": "Civil",
+   "title": "Polar Sacrifice Tee - Ultramarine",
+   "vendor": "Polar",
+   "price": 34.99,
+   "was": 50.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/Screenshot2026-04-17at14-18-13PolarSkateCo.SacrificeT-shirt-Ultramarine12PulgadasBCN.png?v=1776449966",
+   "url": "https://wearecivil.com/products/polar-sacrifice-tee-aquamarine?variant=50767920660768",
+   "also_at": []
+  },
+  {
    "id": "wearecivil.com:9693667524896",
    "store": "Civil",
    "title": "Last Resort Atlas Monogram SS Tee - Fig",
@@ -5403,42 +5379,6 @@
    "also_at": []
   },
   {
-   "id": "august-shop.com:10259060228371",
-   "store": "August",
-   "title": "August \"Ski the Midwest - Stickers\" Heavyweight Cropped T-Shirt (Off White)",
-   "vendor": "August",
-   "price": 39.0,
-   "was": 55.0,
-   "off": 29,
-   "image": "https://cdn.shopify.com/s/files/1/2729/9188/files/10_46af6e91-7101-4aa2-b9f4-d7903da5cd1f.jpg?v=1769120460",
-   "url": "https://august-shop.com/products/august-ski-the-midwest-stickers-heavyweight-cropped-t-shirt-off-white?variant=52891394375955",
-   "also_at": []
-  },
-  {
-   "id": "august-shop.com:10172012986643",
-   "store": "August",
-   "title": "August \"Cigar Lounge - A Smokers Sanctuary\" Cropped Tee (Off Black)",
-   "vendor": "August",
-   "price": 32.0,
-   "was": 45.0,
-   "off": 29,
-   "image": "https://cdn.shopify.com/s/files/1/2729/9188/files/shirtsmokersparadiseblack.jpg?v=1761872329",
-   "url": "https://august-shop.com/products/august-cigar-lounge-a-smokers-sanctuary-cropped-tee-off-black?variant=52559627321619",
-   "also_at": []
-  },
-  {
-   "id": "august-shop.com:10172011413779",
-   "store": "August",
-   "title": "August \"Cigar Lounge - Tienes Una Fosforera?\" Cropped Tee (Off White)",
-   "vendor": "August",
-   "price": 32.0,
-   "was": 45.0,
-   "off": 29,
-   "image": "https://cdn.shopify.com/s/files/1/2729/9188/files/1_825a0bcf-e857-4f88-b453-c7b7ae710adc.jpg?v=1761871222",
-   "url": "https://august-shop.com/products/august-cigar-lounge-tienes-una-fosforera-cropped-tee-off-white?variant=52559617196307",
-   "also_at": []
-  },
-  {
    "id": "shop.atlasskateboarding.com:6707084984416",
    "store": "Atlas SF",
    "title": "Sci-Fi Fantasy Recycle T-Shirt",
@@ -5532,18 +5472,6 @@
    "off": 28,
    "image": "https://cdn.shopify.com/s/files/1/2729/9188/files/13_3b5a917d-0b74-48a7-88c8-80940c2af8ff.jpg?v=1773698278",
    "url": "https://august-shop.com/products/pass-port-orchard-organic-tee-white?variant=53949336551699",
-   "also_at": []
-  },
-  {
-   "id": "august-shop.com:10096616964371",
-   "store": "August",
-   "title": "August \"Mad-Town Cranes\" Hometown Baseball Jersey (Black)",
-   "vendor": "August",
-   "price": 79.0,
-   "was": 110.0,
-   "off": 28,
-   "image": "https://cdn.shopify.com/s/files/1/2729/9188/files/Jersey_529fa3e6-8076-4093-815d-189cbca15c8c.jpg?v=1755388709",
-   "url": "https://august-shop.com/products/august-mad-town-cranes-hometown-baseball-jersey-black?variant=52200293040403",
    "also_at": []
   },
   {
@@ -5736,18 +5664,6 @@
    "off": 26,
    "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/165264387_HBU_1.webp?v=1777750049",
    "url": "https://wearecivil.com/products/obey-visual-studios-flower-harbor-blue?variant=51548233072928",
-   "also_at": []
-  },
-  {
-   "id": "wearecivil.com:10066749456672",
-   "store": "Civil",
-   "title": "Polar Sacrifice Tee - Ultramarine",
-   "vendor": "Polar",
-   "price": 36.99,
-   "was": 50.0,
-   "off": 26,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/Screenshot2026-04-17at14-18-13PolarSkateCo.SacrificeT-shirt-Ultramarine12PulgadasBCN.png?v=1776449966",
-   "url": "https://wearecivil.com/products/polar-sacrifice-tee-aquamarine?variant=50767920660768",
    "also_at": []
   },
   {
@@ -6135,18 +6051,6 @@
    "also_at": []
   },
   {
-   "id": "wearecivil.com:10339035283744",
-   "store": "Civil",
-   "title": "Polar Contrast Tee Fill Logo - Ivory / Black",
-   "vendor": "Polar",
-   "price": 37.99,
-   "was": 50.0,
-   "off": 24,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/Polar-Skate-Co-SU26-Contrast-Tee-Fill-Logo-Ivory-Black-1.png?v=1780009621",
-   "url": "https://wearecivil.com/products/polar-contrast-tee-fill-logo-ivory-black?variant=51752089059616",
-   "also_at": []
-  },
-  {
    "id": "wearecivil.com:10295745511712",
    "store": "Civil",
    "title": "Dark Seas Headmaster V3 Tee - White",
@@ -6386,18 +6290,6 @@
    "off": 20,
    "image": "https://cdn.shopify.com/s/files/1/0619/5347/4815/files/rhythm-everyday-rib-tee-women-s-men-s-tees-1226928228.jpg?v=1776107465",
    "url": "https://www.drifthouse.com/products/rhythm-everyday-rib-tee-brown?variant=48392417083647",
-   "also_at": []
-  },
-  {
-   "id": "wearecivil.com:9391352381728",
-   "store": "Civil",
-   "title": "Pop Trading Trading Tee - Loden Green",
-   "vendor": "Pop Trading Co.",
-   "price": 59.99,
-   "was": 75.0,
-   "off": 20,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/PopTradingTee1.jpg?v=1716400582",
-   "url": "https://wearecivil.com/products/pop-trading-trading-tee-loden-green?variant=48551693025568",
    "also_at": []
   },
   {
