@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T22:08:26+00:00",
- "count": 557,
+ "generated": "2026-12-10T01:04:28+00:00",
+ "count": 555,
  "stores_ok": [
   "Cowtown",
   "Garage Skateshop",
@@ -829,8 +829,8 @@
    "price": 14.47,
    "was": 28.95,
    "off": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0403/9344/1440/files/VORTEX-NAVY-T-SHIRT-1.jpg?v=1733513052",
-   "url": "https://garageskateshop.com/products/vortex-s-s-tee?variant=52099450175648",
+   "image": "https://cdn.shopify.com/s/files/1/0403/9344/1440/files/VORTEX-BLACK-SHIRT-1_b882ea41-235e-42a3-98db-7d9b3c3d2c88.jpg?v=1733513310",
+   "url": "https://garageskateshop.com/products/vortex-s-s-tee?variant=52099461185696",
    "also_at": []
   },
   {
@@ -3619,18 +3619,6 @@
    "also_at": []
   },
   {
-   "id": "www.plaskateboarding.com:8646789693598",
-   "store": "PLA Skate",
-   "title": "MALBON BERMUDA ORIGIN TEE - CREAM",
-   "vendor": "Malbon",
-   "price": 47.0,
-   "was": 68.0,
-   "off": 31,
-   "image": "https://cdn.shopify.com/s/files/1/0736/4771/files/malbon-bermuda-origin-tee-cream.png?v=1775238742",
-   "url": "https://www.plaskateboarding.com/products/malbon-bermuda-origin-tee-cream?variant=46586826293406",
-   "also_at": []
-  },
-  {
    "id": "www.plaskateboarding.com:8530705940638",
    "store": "PLA Skate",
    "title": "NIKE SB CHARCOAL DUNK TEE - WHITE",
@@ -4689,18 +4677,6 @@
    "off": 30,
    "image": "https://cdn.shopify.com/s/files/1/1127/7460/products/DSC_0085_1200x_c73f3b57-61a4-4659-9d63-f51d315dbc6f.png?v=1675485588",
    "url": "https://thisskateshop.com/products/jenkem-core-shirt-black?variant=43631056027893",
-   "also_at": []
-  },
-  {
-   "id": "thisskateshop.com:7932220014837",
-   "store": "This Skateshop",
-   "title": "Skate Jawn | Tape Gun Tee - Grey",
-   "vendor": "Skate Jawn",
-   "price": 19.6,
-   "was": 28.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/1127/7460/products/tapegungreytee_1024x1024_2x_61f12662-27a5-4930-b4dd-8804d8973960.jpg?v=1668487195",
-   "url": "https://thisskateshop.com/products/skate-jawn-tape-gun-tee-grey?variant=43453280649461",
    "also_at": []
   },
   {
