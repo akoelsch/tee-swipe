@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T01:04:28+00:00",
- "count": 555,
+ "generated": "2026-12-11T03:35:25+00:00",
+ "count": 571,
  "stores_ok": [
   "Cowtown",
   "Garage Skateshop",
@@ -72,6 +72,18 @@
  },
  "shirts": [
   {
+   "id": "extrabutterny.com:8578285437111",
+   "store": "Extra Butter",
+   "title": "AND1 Mens Camo Dunk Oversized Graphic Tee",
+   "vendor": "AND1",
+   "price": 10.0,
+   "was": 50.0,
+   "off": 80,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/AD0582-1_ef8817ce-9292-4328-a3e3-226f5da4660e.jpg?v=1784127444",
+   "url": "https://extrabutterny.com/products/and1-mens-camo-dunk-oversized-graphic-tee-ad0582?variant=48485635915959",
+   "also_at": []
+  },
+  {
    "id": "timemachineskateshop.com:7942701580438",
    "store": "Time Machine",
    "title": "Nike SB Rayssa Leal Women's Tee - Black",
@@ -108,18 +120,6 @@
    "also_at": [
     "Extra Butter"
    ]
-  },
-  {
-   "id": "extrabutterny.com:8578285437111",
-   "store": "Extra Butter",
-   "title": "AND1 Mens Camo Dunk Oversized Graphic Tee",
-   "vendor": "AND1",
-   "price": 15.0,
-   "was": 50.0,
-   "off": 70,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/AD0582-1_ef8817ce-9292-4328-a3e3-226f5da4660e.jpg?v=1784127444",
-   "url": "https://extrabutterny.com/products/and1-mens-camo-dunk-oversized-graphic-tee-ad0582?variant=48485635915959",
-   "also_at": []
   },
   {
    "id": "blueflowers.com:8591754985639",
@@ -1214,6 +1214,18 @@
    "also_at": []
   },
   {
+   "id": "extrabutterny.com:8681745645751",
+   "store": "Extra Butter",
+   "title": "Anti Social Social Club x Dickies Mens Logo Tee",
+   "vendor": "Anti Social Social Club",
+   "price": 27.5,
+   "was": 55.0,
+   "off": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/ASSCDICKIES06-1.jpg?v=1785448519",
+   "url": "https://extrabutterny.com/products/anti-social-social-club-x-dickies-mens-logo-tee-asscdickies06?variant=48911821832375",
+   "also_at": []
+  },
+  {
    "id": "extrabutterny.com:8537596264631",
    "store": "Extra Butter",
    "title": "Jungles Mens Slouch Tee",
@@ -2246,6 +2258,44 @@
    "also_at": []
   },
   {
+   "id": "extrabutterny.com:8663350476983",
+   "store": "Extra Butter",
+   "title": "Born X Raised Mens High Highs Performance Sport Tee",
+   "vendor": "Born X Raised",
+   "price": 40.8,
+   "was": 68.0,
+   "off": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/BP001HIHI-BLK-1.jpg?v=1786049022",
+   "url": "https://extrabutterny.com/products/born-x-raised-mens-high-highs-performance-sport-tee-bp001hihi-blk?variant=48872132411575",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8663350182071",
+   "store": "Extra Butter",
+   "title": "Born X Raised Mens Speed Rocker Tee",
+   "vendor": "Born X Raised",
+   "price": 30.0,
+   "was": 50.0,
+   "off": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/B0001SPEED-CRM-1.jpg?v=1786051284",
+   "url": "https://extrabutterny.com/products/born-x-raised-mens-speed-rocker-tee-b0001speed-crm?variant=48872131461303",
+   "also_at": [
+    "Extra Butter"
+   ]
+  },
+  {
+   "id": "extrabutterny.com:8351208964279",
+   "store": "Extra Butter",
+   "title": "Air Jordan Mens Graphic Tee",
+   "vendor": "Air Jordan",
+   "price": 27.0,
+   "was": 45.0,
+   "off": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/IQ0782-045-1.jpg?v=1767652880",
+   "url": "https://extrabutterny.com/products/air-jordan-mens-graphic-tee-iq0782-045?variant=45703972159671",
+   "also_at": []
+  },
+  {
    "id": "www.stardustskateshop.com:9338765705428",
    "store": "Stardust",
    "title": "Nike SB Yuto Horigome Skate T-Shirt Black IM4432-010",
@@ -2498,18 +2548,6 @@
    "also_at": []
   },
   {
-   "id": "www.furnaceskate.com:10220307546296",
-   "store": "Furnace",
-   "title": "Summer Song Tee",
-   "vendor": "Butter Goods",
-   "price": 25.95,
-   "was": 41.95,
-   "off": 38,
-   "image": "https://cdn.shopify.com/s/files/1/0376/9217/files/summerosng.jpg?v=1771549938",
-   "url": "https://www.furnaceskate.com/products/summer-song-tee?variant=52853928951992",
-   "also_at": []
-  },
-  {
    "id": "www.furnaceskate.com:10220306792632",
    "store": "Furnace",
    "title": "Nocturnal Tee",
@@ -2666,18 +2704,6 @@
    "also_at": []
   },
   {
-   "id": "rosestreetskateshop.com:8476811493575",
-   "store": "Rose Street",
-   "title": "Sci-Fi Fantasy Dark Prophecy Tee Black",
-   "vendor": "Sci-Fi Fantasy",
-   "price": 25.0,
-   "was": 39.0,
-   "off": 36,
-   "image": "https://cdn.shopify.com/s/files/1/0279/0889/8860/files/Sci-Fi-Fantasy-product-Rose-Street-Skateshop3.png?v=1756922028",
-   "url": "https://rosestreetskateshop.com/products/sci-fi-fantasy-dark-prophecy-tee-black?variant=45502523310279",
-   "also_at": []
-  },
-  {
    "id": "www.drifthouse.com:9373164863743",
    "store": "Drifthouse",
    "title": "Ishod Wair Loose Fit Skate Tee",
@@ -2737,6 +2763,18 @@
    "off": 36,
    "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/glow-in-the-dark-tee-black-b_cf941f69-60e0-41c8-bf85-8655122000fd.jpg?v=1788140451",
    "url": "https://blueflowers.com/products/glow-in-the-dark-tee-black?variant=51276802916519",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11047643152551",
+   "store": "Blue Flowers",
+   "title": "Pork Soda T-Shirt (Black)",
+   "vendor": "Pleasures",
+   "price": 48.0,
+   "was": 75.0,
+   "off": 36,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/pork-soda-t-shirt-black-f.jpg?v=1782159195",
+   "url": "https://blueflowers.com/products/pork-soda-t-shirt-black?variant=50902366912679",
    "also_at": []
   },
   {
@@ -3703,6 +3741,18 @@
    "also_at": []
   },
   {
+   "id": "blueflowers.com:11047642857639",
+   "store": "Blue Flowers",
+   "title": "Inside Job T-Shirt (Tie-Dye)",
+   "vendor": "Pleasures",
+   "price": 38.0,
+   "was": 55.0,
+   "off": 31,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/inside-job-t-shirt-tie-dye.jpg?v=1782159050",
+   "url": "https://blueflowers.com/products/inside-job-t-shirt-tie-dye?variant=50902365667495",
+   "also_at": []
+  },
+  {
    "id": "wearecivil.com:10088897413408",
    "store": "Civil",
    "title": "GX1000 Japan Tee - Black",
@@ -4162,18 +4212,6 @@
    "also_at": []
   },
   {
-   "id": "www.plaskateboarding.com:8348133818526",
-   "store": "PLA Skate",
-   "title": "NIKE SB LOGO TEE - BLACK/PISTACHIO FROST",
-   "vendor": "NIKE SB",
-   "price": 28.0,
-   "was": 40.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0736/4771/files/nike-sb-logo-tee-black-pistachio-frost-cv7539-013.png?v=1752015021",
-   "url": "https://www.plaskateboarding.com/products/nike-sb-logo-tee-black-pistachio-frost-cv7539-013?variant=45671440449694",
-   "also_at": []
-  },
-  {
    "id": "www.plaskateboarding.com:8288588660894",
    "store": "PLA Skate",
    "title": "POLAR SURF LOGO ACID TEE - LIGHT GREEN",
@@ -4306,6 +4344,54 @@
    "also_at": []
   },
   {
+   "id": "extrabutterny.com:8709075468471",
+   "store": "Extra Butter",
+   "title": "Anti Social Social Club Mens Thermal Tee",
+   "vendor": "Anti Social Social Club",
+   "price": 45.5,
+   "was": 65.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/ASSCFW26SS22-1.psd.jpg?v=1795193279",
+   "url": "https://extrabutterny.com/products/anti-social-social-club-mens-thermal-tee-asscfw26ss22?variant=48987866431671",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8709075140791",
+   "store": "Extra Butter",
+   "title": "Anti Social Social Club Mens Browswer Tee",
+   "vendor": "Anti Social Social Club",
+   "price": 45.5,
+   "was": 65.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/ASSCFW26SS15-1.jpg?v=1795190481",
+   "url": "https://extrabutterny.com/products/anti-social-social-club-mens-browswer-tee-asscfw26ss15?variant=48987865743543",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8709075206327",
+   "store": "Extra Butter",
+   "title": "Anti Social Social Club Mens CD-Rom Tee",
+   "vendor": "Anti Social Social Club",
+   "price": 45.5,
+   "was": 65.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/ASSCFW26SS16-1.jpg?v=1795191345",
+   "url": "https://extrabutterny.com/products/anti-social-social-club-mens-cd-rom-tee-asscfw26ss16?variant=48987865907383",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:15915295342775",
+   "store": "Extra Butter",
+   "title": "Patta Mens Perfecto Tee",
+   "vendor": "Patta",
+   "price": 44.8,
+   "was": 64.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/POC-AW26-1000-290-0155-002-1.jpg?v=1794346969",
+   "url": "https://extrabutterny.com/products/patta-mens-perfecto-tee-poc-aw26-1000-290-0155-002?variant=57938197643447",
+   "also_at": []
+  },
+  {
    "id": "extrabutterny.com:8621491060919",
    "store": "Extra Butter",
    "title": "Anti Social Social Club Mens Rhinestone Tee",
@@ -4320,6 +4406,47 @@
    ]
   },
   {
+   "id": "extrabutterny.com:15889650516151",
+   "store": "Extra Butter",
+   "title": "Patta Mens Championship Tee",
+   "vendor": "Patta",
+   "price": 45.5,
+   "was": 65.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/POC-AW26-1000-290-0164-001-1.jpg?v=1794340375",
+   "url": "https://extrabutterny.com/products/patta-mens-championship-tee-poc-aw26-1000-290-0164-001?variant=57776160309431",
+   "also_at": [
+    "Extra Butter",
+    "Extra Butter"
+   ]
+  },
+  {
+   "id": "extrabutterny.com:15886798749879",
+   "store": "Extra Butter",
+   "title": "Thisisneverthat Mens Paint Slab Tee",
+   "vendor": "Thisisneverthat",
+   "price": 38.5,
+   "was": 55.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/TN263TTSST02-LAND-1.jpg?v=1793985999",
+   "url": "https://extrabutterny.com/products/thisisneverthat-mens-paint-slab-tee-tn263ttsst02-land?variant=57724006891703",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8836106322103",
+   "store": "Extra Butter",
+   "title": "C.P. Company Mens Jersey Short Sleeve Goggle Tee",
+   "vendor": "C.P. Company",
+   "price": 98.0,
+   "was": 140.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/RCCMTS725A-005100W-888-1.jpg?v=1792607026",
+   "url": "https://extrabutterny.com/products/cp-company-mens-shortsleeve-goggle-tee-jersey-rccmts725a-005100w-888?variant=49324965494967",
+   "also_at": [
+    "Extra Butter"
+   ]
+  },
+  {
    "id": "extrabutterny.com:8680985362615",
    "store": "Extra Butter",
    "title": "L/AB c/o Off-White\u2122 Mens Off Active Tee",
@@ -4329,6 +4456,66 @@
    "off": 30,
    "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/LABF26T079-100-2.jpg?v=1793029325",
    "url": "https://extrabutterny.com/products/off-white-mens-off-active-shortsleeve-tee-labf26t079-100?variant=48908471271607",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8786770362551",
+   "store": "Extra Butter",
+   "title": "Born X Raised Mens LLorona Tee",
+   "vendor": "Born X Raised",
+   "price": 56.0,
+   "was": 80.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/B0001LLORO-VTBK-1.jpg?v=1790787927",
+   "url": "https://extrabutterny.com/products/born-x-raised-mens-llorona-tee-b0001lloro-vtbk?variant=49201228349623",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8786770329783",
+   "store": "Extra Butter",
+   "title": "Born X Raised Mens Fantasy Rocker Tee",
+   "vendor": "Born X Raised",
+   "price": 35.0,
+   "was": 50.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/B0001FANTS-BLK-1.jpg?v=1790786130",
+   "url": "https://extrabutterny.com/products/born-x-raised-mens-fantasy-rocker-tee-b0001fants-blk?variant=49201228513463",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8786770428087",
+   "store": "Extra Butter",
+   "title": "Born X Raised Mens Two Pair Tee",
+   "vendor": "Born X Raised",
+   "price": 35.0,
+   "was": 50.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/B0001TWOPR-BLK-1.jpg?v=1790782247",
+   "url": "https://extrabutterny.com/products/born-x-raised-mens-two-pair-tee-b0001twopr-blk?variant=49201228677303",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8858497679543",
+   "store": "Extra Butter",
+   "title": "TwoJeys x Peggy Gou Flames Tee",
+   "vendor": "TwoJeys",
+   "price": 45.5,
+   "was": 65.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/4484680040-1.jpg?v=1793049289",
+   "url": "https://extrabutterny.com/products/twojeys-x-peggy-guo-flames-tee-4484680040?variant=49422494236855",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8858497646775",
+   "store": "Extra Butter",
+   "title": "TwoJeys x Peggy Gou Cheerleader Tee",
+   "vendor": "TwoJeys",
+   "price": 45.5,
+   "was": 65.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/4489682500-1.jpg?v=1793046985",
+   "url": "https://extrabutterny.com/products/twojeys-x-peggy-guo-cheerleader-tee-4489682500?variant=49422494105783",
    "also_at": []
   },
   {
@@ -4380,6 +4567,42 @@
    "also_at": []
   },
   {
+   "id": "extrabutterny.com:8709229412535",
+   "store": "Extra Butter",
+   "title": "Jungles Mens Double Happiness Tee",
+   "vendor": "Jungles",
+   "price": 49.0,
+   "was": 70.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/SS-DH-BLK-1_4f33735c-8654-44b4-8413-f118d09208c5.jpg?v=1789418195",
+   "url": "https://extrabutterny.com/products/jungles-mens-double-happiness-tee-ss-dh-blk?variant=48988542140599",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8709229379767",
+   "store": "Extra Butter",
+   "title": "Jungles Mens I'm Sorry Tee",
+   "vendor": "Jungles",
+   "price": 49.0,
+   "was": 70.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/SS-SRY-BLK-1.jpg?v=1789419585",
+   "url": "https://extrabutterny.com/products/jungles-mens-im-sorry-tee-ss-sry-blk?variant=48988542009527",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8688067707063",
+   "store": "Extra Butter",
+   "title": "Alex Zono Mens Dancer Raglan Tee",
+   "vendor": "Alex Zono",
+   "price": 56.0,
+   "was": 80.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/AZ-DLAR-DANCER-BLU-1.jpg?v=1786046625",
+   "url": "https://extrabutterny.com/products/alex-zono-mens-dancer-raglan-sweatshirts-az-dlar-dancer-blu?variant=48930775957687",
+   "also_at": []
+  },
+  {
    "id": "extrabutterny.com:8700595732663",
    "store": "Extra Butter",
    "title": "Honor The Gift Mens Stronger As A Collective Tee",
@@ -4418,32 +4641,6 @@
    "also_at": []
   },
   {
-   "id": "extrabutterny.com:8663350476983",
-   "store": "Extra Butter",
-   "title": "Born X Raised Mens High Highs Performance Sport Tee",
-   "vendor": "Born X Raised",
-   "price": 47.6,
-   "was": 68.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/BP001HIHI-BLK-1.jpg?v=1786049022",
-   "url": "https://extrabutterny.com/products/born-x-raised-mens-high-highs-performance-sport-tee-bp001hihi-blk?variant=48872132411575",
-   "also_at": []
-  },
-  {
-   "id": "extrabutterny.com:8663350182071",
-   "store": "Extra Butter",
-   "title": "Born X Raised Mens Speed Rocker Tee",
-   "vendor": "Born X Raised",
-   "price": 35.0,
-   "was": 50.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/B0001SPEED-CRM-1.jpg?v=1786051284",
-   "url": "https://extrabutterny.com/products/born-x-raised-mens-speed-rocker-tee-b0001speed-crm?variant=48872131461303",
-   "also_at": [
-    "Extra Butter"
-   ]
-  },
-  {
    "id": "extrabutterny.com:8579936911543",
    "store": "Extra Butter",
    "title": "Nike Womens USA x VAA Short-Sleeve Soccer Tee",
@@ -4456,27 +4653,39 @@
    "also_at": []
   },
   {
-   "id": "extrabutterny.com:8681745645751",
+   "id": "extrabutterny.com:8610609660087",
    "store": "Extra Butter",
-   "title": "Anti Social Social Club x Dickies Mens Logo Tee",
-   "vendor": "Anti Social Social Club",
-   "price": 38.5,
-   "was": 55.0,
+   "title": "Y-3 Mens Running Short Sleeve Tee",
+   "vendor": "Y-3",
+   "price": 84.0,
+   "was": 120.0,
    "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/ASSCDICKIES06-1.jpg?v=1785448519",
-   "url": "https://extrabutterny.com/products/anti-social-social-club-x-dickies-mens-logo-tee-asscdickies06?variant=48911821832375",
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/KF6197-1.jpg?v=1785178079",
+   "url": "https://extrabutterny.com/products/y-3-mens-run-shortsleeve-tee-kf6197?variant=48618767777975",
    "also_at": []
   },
   {
-   "id": "extrabutterny.com:8622723104951",
+   "id": "extrabutterny.com:8610609561783",
    "store": "Extra Butter",
-   "title": "Fear of God ESSENTIALS Mens Trainining 90's Short Sleeve Tee",
-   "vendor": "Fear of God ESSENTIALS",
-   "price": 63.0,
-   "was": 90.0,
+   "title": "Y-3 Mens GFX Run Shortsleeve Tee",
+   "vendor": "Y-3",
+   "price": 91.0,
+   "was": 130.0,
    "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/125SP264111F-1.jpg?v=1784760932",
-   "url": "https://extrabutterny.com/products/fear-of-god-essentials-mens-trainining-90s-short-sleeve-tee-125sp264111f?variant=48754958401719",
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/KQ8573-1.jpg?v=1781892029",
+   "url": "https://extrabutterny.com/products/y-3-mens-gfx-run-shortsleeve-tee-kq8573?variant=48618767450295",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8681009676471",
+   "store": "Extra Butter",
+   "title": "Oakley Mens FGL Union Pocket Tee",
+   "vendor": "Oakley",
+   "price": 49.0,
+   "was": 70.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/FOA408797-100-1.jpg?v=1784834824",
+   "url": "https://extrabutterny.com/products/oakley-mens-fgl-union-pocket-tee-foa408797-100?variant=48908521210039",
    "also_at": []
   },
   {
@@ -4594,18 +4803,6 @@
    "also_at": [
     "Extra Butter"
    ]
-  },
-  {
-   "id": "extrabutterny.com:8351208964279",
-   "store": "Extra Butter",
-   "title": "Air Jordan Mens Graphic Tee",
-   "vendor": "Air Jordan",
-   "price": 31.5,
-   "was": 45.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/IQ0782-045-1.jpg?v=1767652880",
-   "url": "https://extrabutterny.com/products/air-jordan-mens-graphic-tee-iq0782-045?variant=45703972159671",
-   "also_at": []
   },
   {
    "id": "extrabutterny.com:8314663731383",
