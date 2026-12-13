@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T03:35:25+00:00",
- "count": 571,
+ "generated": "2026-12-13T02:10:52+00:00",
+ "count": 600,
  "stores_ok": [
   "Cowtown",
   "Garage Skateshop",
@@ -143,6 +143,18 @@
    "off": 64,
    "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/could-only-remember-t-shirt-hard-washed-black-f.jpg?v=1784341794",
    "url": "https://blueflowers.com/products/could-only-remember-t-shirt-hard-washed-black?variant=50987409539239",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11047642857639",
+   "store": "Blue Flowers",
+   "title": "Inside Job T-Shirt (Tie-Dye)",
+   "vendor": "Pleasures",
+   "price": 20.0,
+   "was": 55.0,
+   "off": 64,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/inside-job-t-shirt-tie-dye.jpg?v=1782159050",
+   "url": "https://blueflowers.com/products/inside-job-t-shirt-tie-dye?variant=50902365667495",
    "also_at": []
   },
   {
@@ -352,18 +364,28 @@
    "also_at": []
   },
   {
-   "id": "rosestreetskateshop.com:8512280297671",
-   "store": "Rose Street",
-   "title": "Polar Sacrifice 2 Tee Black",
-   "vendor": "Polar",
-   "price": 25.0,
-   "was": 55.0,
-   "off": 55,
-   "image": "https://cdn.shopify.com/s/files/1/0279/0889/8860/files/Screenshot2025-10-03at5.20.46PM.png?v=1759545593",
-   "url": "https://rosestreetskateshop.com/products/polar-sacrifice-2-tee-black?variant=45621720481991",
-   "also_at": [
-    "Civil"
-   ]
+   "id": "blueflowers.com:11047642890407",
+   "store": "Blue Flowers",
+   "title": "Hammer T-Shirt (Black)",
+   "vendor": "Pleasures",
+   "price": 20.0,
+   "was": 46.0,
+   "off": 57,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/hammer-t-shirt-black.jpg?v=1782159067",
+   "url": "https://blueflowers.com/products/hammer-t-shirt-black?variant=50902365765799",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:10200802033831",
+   "store": "Blue Flowers",
+   "title": "Glo Dime Sun T-Shirt (White)",
+   "vendor": "Dime",
+   "price": 18.0,
+   "was": 41.0,
+   "off": 56,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/glo-dime-sun-t-shirt-white-f.jpg?v=1779664636",
+   "url": "https://blueflowers.com/products/glo-dime-sun-t-shirt-white?variant=49970191106215",
+   "also_at": []
   },
   {
    "id": "blueflowers.com:8638878449831",
@@ -375,6 +397,18 @@
    "off": 55,
    "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/the-weird-years-short-sleeve-tee-black.jpg?v=1763578277",
    "url": "https://blueflowers.com/products/the-weird-years-short-sleeve-tee-black?variant=47288083349671",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:8761282724007",
+   "store": "Blue Flowers",
+   "title": "Free Metalwood T-Shirt (Black)",
+   "vendor": "Metalwood",
+   "price": 28.0,
+   "was": 62.0,
+   "off": 55,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/free-metalwood-t-shirt-black-f.jpg?v=1774608868",
+   "url": "https://blueflowers.com/products/free-metalwood-t-shirt-black?variant=48170301849767",
    "also_at": []
   },
   {
@@ -390,6 +424,30 @@
    "also_at": []
   },
   {
+   "id": "blueflowers.com:8855238508711",
+   "store": "Blue Flowers",
+   "title": "Venom Protector S/S Tee (Black)",
+   "vendor": "HUF",
+   "price": 18.0,
+   "was": 38.0,
+   "off": 53,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/venom-protector-s-s-tee-black-f.jpg?v=1776277939",
+   "url": "https://blueflowers.com/products/venom-protector-s-s-tee-black?variant=48437351350439",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:8855237951655",
+   "store": "Blue Flowers",
+   "title": "Without Fear S/S Tee (Black)",
+   "vendor": "HUF",
+   "price": 18.0,
+   "was": 38.0,
+   "off": 53,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/without-fear-s-s-tee-black-f.jpg?v=1776277912",
+   "url": "https://blueflowers.com/products/without-fear-s-s-tee-black?variant=48437350629543",
+   "also_at": []
+  },
+  {
    "id": "familiaskate.com:10727888159032",
    "store": "Familia",
    "title": "SCI-FI CORPORATE AESTHETICS TEE (FINAL SALE)",
@@ -399,6 +457,18 @@
    "off": 52,
    "image": "https://cdn.shopify.com/s/files/1/0670/4513/0552/files/SCIFI-CORPO.jpg?v=1781794010",
    "url": "https://familiaskate.com/products/corporate-aesthetics-tee?variant=52491069292856",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11047642759335",
+   "store": "Blue Flowers",
+   "title": "Navigate T-Shirt (Black)",
+   "vendor": "Pleasures",
+   "price": 20.0,
+   "was": 42.0,
+   "off": 52,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/navigate-t-shirt-black.jpg?v=1782159018",
+   "url": "https://blueflowers.com/products/navigate-t-shirt-black?variant=50902365307047",
    "also_at": []
   },
   {
@@ -1178,6 +1248,114 @@
    "also_at": []
   },
   {
+   "id": "familiaskate.com:10648024449336",
+   "store": "Familia",
+   "title": "CIVILIST MINI LOGO TEE",
+   "vendor": "CIVILIST",
+   "price": 25.0,
+   "was": 50.0,
+   "off": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0670/4513/0552/files/CIVILIST-MINI.jpg?v=1776143218",
+   "url": "https://familiaskate.com/products/mini-logo-tee?variant=52141825327416",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11163324252327",
+   "store": "Blue Flowers",
+   "title": "Glow In The Dark Tee (Black)",
+   "vendor": "Anti Social Social Club",
+   "price": 35.0,
+   "was": 70.0,
+   "off": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/glow-in-the-dark-tee-black-b_cf941f69-60e0-41c8-bf85-8655122000fd.jpg?v=1788140451",
+   "url": "https://blueflowers.com/products/glow-in-the-dark-tee-black?variant=51276802916519",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11070868029607",
+   "store": "Blue Flowers",
+   "title": "Salvation Tee (Black)",
+   "vendor": "Born X Raised",
+   "price": 25.0,
+   "was": 50.0,
+   "off": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/salvation-tee-black-f.jpg?v=1784338097",
+   "url": "https://blueflowers.com/products/salvation-tee-black?variant=50991665643687",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11070867964071",
+   "store": "Blue Flowers",
+   "title": "Parlay Tee (Black)",
+   "vendor": "Born X Raised",
+   "price": 25.0,
+   "was": 50.0,
+   "off": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/parlay-tee-black-b.jpg?v=1784337520",
+   "url": "https://blueflowers.com/products/parlay-tee-black?variant=50991665447079",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11070867898535",
+   "store": "Blue Flowers",
+   "title": "Paranoia Crest Tee (Black)",
+   "vendor": "Born X Raised",
+   "price": 25.0,
+   "was": 50.0,
+   "off": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/paranoia-crest-tee-black-b.jpg?v=1784337496",
+   "url": "https://blueflowers.com/products/paranoia-crest-tee-black?variant=50991665217703",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11047925547175",
+   "store": "Blue Flowers",
+   "title": "Swim Society Tee (Ivy)",
+   "vendor": "Pearl",
+   "price": 25.0,
+   "was": 50.0,
+   "off": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/swim-society-tee-ivy-f_15553e05-dab6-4013-8c5a-f0778bdf1642.jpg?v=1783769826",
+   "url": "https://blueflowers.com/products/swim-society-tee-ivy?variant=50903096656039",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11047925579943",
+   "store": "Blue Flowers",
+   "title": "High Quality Output Tee (Navy)",
+   "vendor": "Pearl",
+   "price": 25.0,
+   "was": 50.0,
+   "off": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/high-quality-output-tee-navy-f_bfe8206a-4922-495f-a8ca-2fca3bbe9647.jpg?v=1783769864",
+   "url": "https://blueflowers.com/products/high-quality-output-tee-navy?variant=50903096754343",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:9567934644391",
+   "store": "Blue Flowers",
+   "title": "Money Bunny Tee (Black)",
+   "vendor": "GX1000",
+   "price": 18.0,
+   "was": 36.0,
+   "off": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/money-bunny-tee-black.jpg?v=1777729492",
+   "url": "https://blueflowers.com/products/money-bunny-tee-black?variant=49264191733927",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:9567933530279",
+   "store": "Blue Flowers",
+   "title": "Free Acid Tee (Black)",
+   "vendor": "GX1000",
+   "price": 18.0,
+   "was": 36.0,
+   "off": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/free-acid-tee-black.jpg?v=1777729525",
+   "url": "https://blueflowers.com/products/free-acid-tee-black?variant=49264190521511",
+   "also_at": []
+  },
+  {
    "id": "blueflowers.com:8761121079463",
    "store": "Blue Flowers",
    "title": "Genes Tee (Brown)",
@@ -1211,30 +1389,6 @@
    "off": 50,
    "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/brap-tee-white.jpg?v=1766120056",
    "url": "https://blueflowers.com/products/brap-tee-white?variant=47471291695271",
-   "also_at": []
-  },
-  {
-   "id": "extrabutterny.com:8681745645751",
-   "store": "Extra Butter",
-   "title": "Anti Social Social Club x Dickies Mens Logo Tee",
-   "vendor": "Anti Social Social Club",
-   "price": 27.5,
-   "was": 55.0,
-   "off": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/ASSCDICKIES06-1.jpg?v=1785448519",
-   "url": "https://extrabutterny.com/products/anti-social-social-club-x-dickies-mens-logo-tee-asscdickies06?variant=48911821832375",
-   "also_at": []
-  },
-  {
-   "id": "extrabutterny.com:8537596264631",
-   "store": "Extra Butter",
-   "title": "Jungles Mens Slouch Tee",
-   "vendor": "Jungles",
-   "price": 35.0,
-   "was": 70.0,
-   "off": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/SS-SLCH-GRY-1.jpg?v=1784322721",
-   "url": "https://extrabutterny.com/products/jungles-mens-slouch-tee-ss-slch-gry?variant=47681541308599",
    "also_at": []
   },
   {
@@ -1286,20 +1440,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/IB3141-413-1.jpg?v=1770399211",
    "url": "https://extrabutterny.com/products/nike-x-inter-milan-mens-soccer-tee-ib3141-413?variant=45561260998839",
    "also_at": []
-  },
-  {
-   "id": "extrabutterny.com:8356585767095",
-   "store": "Extra Butter",
-   "title": "Stone Island Mens Organic Cotton \"Archivio\" Print  Tee",
-   "vendor": "Stone Island",
-   "price": 140.0,
-   "was": 280.0,
-   "off": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/L1S152100023S0091-V0029-1.jpg?v=1768606974",
-   "url": "https://extrabutterny.com/products/stone-island-mens-ss-tee-l1s152100023s0091-v0029?variant=45720910528695",
-   "also_at": [
-    "Extra Butter"
-   ]
   },
   {
    "id": "extrabutterny.com:8154241401015",
@@ -1704,27 +1844,63 @@
    "also_at": []
   },
   {
-   "id": "blueflowers.com:8855238508711",
+   "id": "blueflowers.com:11163323826343",
    "store": "Blue Flowers",
-   "title": "Venom Protector S/S Tee (Black)",
-   "vendor": "HUF",
-   "price": 20.0,
-   "was": 38.0,
+   "title": "Canceled Again Tee (Black)",
+   "vendor": "Anti Social Social Club",
+   "price": 40.0,
+   "was": 75.0,
    "off": 47,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/venom-protector-s-s-tee-black-f.jpg?v=1776277939",
-   "url": "https://blueflowers.com/products/venom-protector-s-s-tee-black?variant=48437351350439",
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/canceled-again-tee-black-f_f72510b8-05df-4a2f-a6bc-721fdec34e8f.jpg?v=1788140240",
+   "url": "https://blueflowers.com/products/canceled-again-tee-black?variant=51276800360615",
    "also_at": []
   },
   {
-   "id": "blueflowers.com:8855237951655",
+   "id": "blueflowers.com:11163323957415",
    "store": "Blue Flowers",
-   "title": "Without Fear S/S Tee (Black)",
-   "vendor": "HUF",
-   "price": 20.0,
-   "was": 38.0,
+   "title": "Weathered Mind Games Tee (Black)",
+   "vendor": "Anti Social Social Club",
+   "price": 40.0,
+   "was": 75.0,
    "off": 47,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/without-fear-s-s-tee-black-f.jpg?v=1776277912",
-   "url": "https://blueflowers.com/products/without-fear-s-s-tee-black?variant=48437350629543",
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/weathered-mind-games-tee-black-b_36b45a8e-8310-4b81-84ec-d3cf3616a9a7.jpg?v=1788140298",
+   "url": "https://blueflowers.com/products/weathered-mind-games-tee-black?variant=51276800917671",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11163323891879",
+   "store": "Blue Flowers",
+   "title": "Weathered Mind Games Tee (White)",
+   "vendor": "Anti Social Social Club",
+   "price": 40.0,
+   "was": 75.0,
+   "off": 47,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/weathered-mind-games-tee-white-b_98da3f4e-40b1-4026-8967-2b438b1f67a5.jpg?v=1788140267",
+   "url": "https://blueflowers.com/products/weathered-mind-games-tee-white?variant=51276800753831",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11163324186791",
+   "store": "Blue Flowers",
+   "title": "Embroidered Rose Kkotch Tee (White)",
+   "vendor": "Anti Social Social Club",
+   "price": 45.0,
+   "was": 85.0,
+   "off": 47,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/embroidered-rose-kkotch-tee-white-b_a3f97014-aa99-48eb-ae02-5212509c6fa2.jpg?v=1788140419",
+   "url": "https://blueflowers.com/products/embroidered-rose-kkotch-tee-white?variant=51276802490535",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11163324121255",
+   "store": "Blue Flowers",
+   "title": "Embroidered Rose Kkotch Tee (Black)",
+   "vendor": "Anti Social Social Club",
+   "price": 45.0,
+   "was": 85.0,
+   "off": 47,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/embroidered-rose-kkotch-tee-black-b_f6dac315-e6a3-4ab0-af26-5f83452ef360.jpg?v=1788140382",
+   "url": "https://blueflowers.com/products/embroidered-rose-kkotch-tee-black?variant=51276802097319",
    "also_at": []
   },
   {
@@ -1800,15 +1976,15 @@
    "also_at": []
   },
   {
-   "id": "blueflowers.com:8761282724007",
-   "store": "Blue Flowers",
-   "title": "Free Metalwood T-Shirt (Black)",
-   "vendor": "Metalwood",
-   "price": 34.0,
-   "was": 62.0,
+   "id": "www.drifthouse.com:9373164863743",
+   "store": "Drifthouse",
+   "title": "Ishod Wair Loose Fit Skate Tee",
+   "vendor": "Nike SB",
+   "price": 29.99,
+   "was": 55.0,
    "off": 45,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/free-metalwood-t-shirt-black-f.jpg?v=1774608868",
-   "url": "https://blueflowers.com/products/free-metalwood-t-shirt-black?variant=48170301849767",
+   "image": "https://cdn.shopify.com/s/files/1/0619/5347/4815/files/AURORA_IH1437-010_PHSYM001-2000.jpg?v=1771451326",
+   "url": "https://www.drifthouse.com/products/nike-sb-ishod-wair-loose-fit-skate-tee-black?variant=48183514038527",
    "also_at": []
   },
   {
@@ -1910,6 +2086,18 @@
    "also_at": []
   },
   {
+   "id": "blueflowers.com:9572079272103",
+   "store": "Blue Flowers",
+   "title": "Stuck On You S/S Tee (Lilac Chalk)",
+   "vendor": "HUF",
+   "price": 20.0,
+   "was": 36.0,
+   "off": 44,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/stuck-on-you-s-s-tee-lilac-chalk-f.jpg?v=1777742706",
+   "url": "https://blueflowers.com/products/stuck-on-you-s-s-tee-lilac-chalk?variant=49269120139431",
+   "also_at": []
+  },
+  {
    "id": "wearecivil.com:10127894282528",
    "store": "Civil",
    "title": "Nike SB Krampus T-Shirt - White",
@@ -1958,6 +2146,30 @@
    "also_at": []
   },
   {
+   "id": "blueflowers.com:11163324055719",
+   "store": "Blue Flowers",
+   "title": "Illustrated Tee (Black)",
+   "vendor": "Anti Social Social Club",
+   "price": 40.0,
+   "was": 70.0,
+   "off": 43,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/illustrated-tee-black-f_f35adabd-98ff-4186-bfcd-df19cc5fb323.jpg?v=1788140359",
+   "url": "https://blueflowers.com/products/illustrated-tee-black?variant=51276801704103",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11163323990183",
+   "store": "Blue Flowers",
+   "title": "Illustrated Tee (White)",
+   "vendor": "Anti Social Social Club",
+   "price": 40.0,
+   "was": 70.0,
+   "off": 43,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/illustrated-tee-white-f_974dc525-99b8-49c7-9f4a-5b3320fb59fa.jpg?v=1788140328",
+   "url": "https://blueflowers.com/products/illustrated-tee-white?variant=51276801310887",
+   "also_at": []
+  },
+  {
    "id": "www.furnaceskate.com:10017563050168",
    "store": "Furnace",
    "title": "Octo Tee",
@@ -1979,6 +2191,54 @@
    "off": 42,
    "image": "https://cdn.shopify.com/s/files/1/0594/3915/3321/files/nike-sb-black-yuto-horigome-air-force-1-skate-tee-tees-nike-sb-957637.jpg?v=1787523857",
    "url": "https://coureurgoods.com/products/nike-sb-black-yuto-horigome-air-force-1-skate-tee?variant=49074694258943",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11179501093031",
+   "store": "Blue Flowers",
+   "title": "Bright Future S/S T-Shirt (White)",
+   "vendor": "Students",
+   "price": 32.0,
+   "was": 54.0,
+   "off": 41,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/BRIGHT_FUTURE.png?v=1789754467",
+   "url": "https://blueflowers.com/products/bright-future-s-s-t-shirt-white?variant=51350079996071",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11179499815079",
+   "store": "Blue Flowers",
+   "title": "Give Me Peace S/S T-Shirt (Black)",
+   "vendor": "Students",
+   "price": 32.0,
+   "was": 54.0,
+   "off": 41,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/PEACE_BLK.png?v=1789754435",
+   "url": "https://blueflowers.com/products/give-me-peace-s-s-t-shirt-black?variant=51350076588199",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:9296969007271",
+   "store": "Blue Flowers",
+   "title": "Bronze 19 Tee (White)",
+   "vendor": "Bronze 56K",
+   "price": 20.0,
+   "was": 34.0,
+   "off": 41,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/bronze-19-tee-white.jpg?v=1777163477",
+   "url": "https://blueflowers.com/products/bronze-19-tee-white?variant=48952756764839",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:9296968122535",
+   "store": "Blue Flowers",
+   "title": "Older Brother Tee (Forest)",
+   "vendor": "Bronze 56K",
+   "price": 20.0,
+   "was": 34.0,
+   "off": 41,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/older-brother-tee-forest.jpg?v=1777163462",
+   "url": "https://blueflowers.com/products/older-brother-tee-forest?variant=48952755552423",
    "also_at": []
   },
   {
@@ -2279,9 +2539,7 @@
    "off": 40,
    "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/B0001SPEED-CRM-1.jpg?v=1786051284",
    "url": "https://extrabutterny.com/products/born-x-raised-mens-speed-rocker-tee-b0001speed-crm?variant=48872131461303",
-   "also_at": [
-    "Extra Butter"
-   ]
+   "also_at": []
   },
   {
    "id": "extrabutterny.com:8351208964279",
@@ -2464,27 +2722,51 @@
    "also_at": []
   },
   {
-   "id": "blueflowers.com:9567934644391",
+   "id": "blueflowers.com:11098531233959",
    "store": "Blue Flowers",
-   "title": "Money Bunny Tee (Black)",
+   "title": "Outlaw Tee (Black)",
    "vendor": "GX1000",
    "price": 22.0,
    "was": 36.0,
    "off": 39,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/money-bunny-tee-black.jpg?v=1777729492",
-   "url": "https://blueflowers.com/products/money-bunny-tee-black?variant=49264191733927",
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/outlaw-tee-black.jpg?v=1785736727",
+   "url": "https://blueflowers.com/products/outlaw-tee-black?variant=51083620057255",
    "also_at": []
   },
   {
-   "id": "blueflowers.com:9567933530279",
+   "id": "blueflowers.com:11098531135655",
    "store": "Blue Flowers",
-   "title": "Free Acid Tee (Black)",
+   "title": "Drunk in SF Tee (Black)",
    "vendor": "GX1000",
    "price": 22.0,
    "was": 36.0,
    "off": 39,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/free-acid-tee-black.jpg?v=1777729525",
-   "url": "https://blueflowers.com/products/free-acid-tee-black?variant=49264190521511",
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/drunk-in-sf-tee-black.jpg?v=1785736693",
+   "url": "https://blueflowers.com/products/drunk-in-sf-tee-black?variant=51083619958951",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11098531070119",
+   "store": "Blue Flowers",
+   "title": "2 Headed Tee (Brown)",
+   "vendor": "GX1000",
+   "price": 22.0,
+   "was": 36.0,
+   "off": 39,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/2-headed-tee-brown.jpg?v=1785736665",
+   "url": "https://blueflowers.com/products/2-headed-tee-brown?variant=51083619729575",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11098531037351",
+   "store": "Blue Flowers",
+   "title": "Bomb Hills Not Countries Tee (Sand w/Black Font)",
+   "vendor": "GX1000",
+   "price": 22.0,
+   "was": 36.0,
+   "off": 39,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/bomb-hills-not-countries-tee-sand-w-black-font.jpg?v=1785736650",
+   "url": "https://blueflowers.com/products/bomb-hills-not-countries-tee-sand-w-black-font?variant=51083619631271",
    "also_at": []
   },
   {
@@ -2644,6 +2926,42 @@
    "also_at": []
   },
   {
+   "id": "blueflowers.com:11180719997095",
+   "store": "Blue Flowers",
+   "title": "S/S Hot Rat T-Shirt",
+   "vendor": "Carhartt WIP",
+   "price": 36.0,
+   "was": 58.0,
+   "off": 38,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/s-s-hot-rat-t-shirt-f.jpg?v=1791163335",
+   "url": "https://blueflowers.com/products/s-s-hot-rat-t-shirt?variant=51358004248743",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11076272357543",
+   "store": "Blue Flowers",
+   "title": "S/S Waves T-Shirt (Curacao)",
+   "vendor": "Carhartt WIP",
+   "price": 36.0,
+   "was": 58.0,
+   "off": 38,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/s-s-waves-t-shirt-curacao-b.jpg?v=1785815487",
+   "url": "https://blueflowers.com/products/s-s-waves-t-shirt-curacao?variant=51016054341799",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11076272390311",
+   "store": "Blue Flowers",
+   "title": "S/S Pinball T-Shirt (Black)",
+   "vendor": "Carhartt WIP",
+   "price": 36.0,
+   "was": 58.0,
+   "off": 38,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/s-s-pinball-t-shirt-black-b.jpg?v=1785816507",
+   "url": "https://blueflowers.com/products/s-s-pinball-t-shirt-black?variant=51016054472871",
+   "also_at": []
+  },
+  {
    "id": "wearecivil.com:9157921472800",
    "store": "Civil",
    "title": "Theories Rasputin Tee",
@@ -2665,6 +2983,42 @@
    "off": 37,
    "image": "https://cdn.shopify.com/s/files/1/1728/9265/files/BakerTee1024LogoBlkYlw.jpg?v=1730496366",
    "url": "https://shop.atlasskateboarding.com/products/baker-brand-logo-t-shirt?variant=41336706433120",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11076272128167",
+   "store": "Blue Flowers",
+   "title": "S/S Base T-Shirt (White/Black)",
+   "vendor": "Carhartt WIP",
+   "price": 24.0,
+   "was": 38.0,
+   "off": 37,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/s-s-base-t-shirt-white-black-f.jpg?v=1785813606",
+   "url": "https://blueflowers.com/products/s-s-base-t-shirt-white-black?variant=51016053489831",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11076272160935",
+   "store": "Blue Flowers",
+   "title": "S/S Base T-Shirt (Black/White)",
+   "vendor": "Carhartt WIP",
+   "price": 24.0,
+   "was": 38.0,
+   "off": 37,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/s-s-base-t-shirt-black-white-f.jpg?v=1785813636",
+   "url": "https://blueflowers.com/products/s-s-base-t-shirt-black-white?variant=51016053653671",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11076274618535",
+   "store": "Blue Flowers",
+   "title": "Sinister S/S Tee (Black)",
+   "vendor": "HUF",
+   "price": 24.0,
+   "was": 38.0,
+   "off": 37,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/sinister-s-s-tee-black-fa.jpg?v=1795614108",
+   "url": "https://blueflowers.com/products/sinister-s-s-tee-black?variant=51016062927015",
    "also_at": []
   },
   {
@@ -2704,18 +3058,6 @@
    "also_at": []
   },
   {
-   "id": "www.drifthouse.com:9373164863743",
-   "store": "Drifthouse",
-   "title": "Ishod Wair Loose Fit Skate Tee",
-   "vendor": "Nike SB",
-   "price": 34.99,
-   "was": 55.0,
-   "off": 36,
-   "image": "https://cdn.shopify.com/s/files/1/0619/5347/4815/files/AURORA_IH1437-010_PHSYM001-2000.jpg?v=1771451326",
-   "url": "https://www.drifthouse.com/products/nike-sb-ishod-wair-loose-fit-skate-tee-black?variant=48183514038527",
-   "also_at": []
-  },
-  {
    "id": "olympiaskateshop.com:8070495764787",
    "store": "Olympia",
    "title": "SPITFIRE WHEELS BIGHEAD TEE NAVY GOLD",
@@ -2751,18 +3093,6 @@
    "off": 36,
    "image": "https://cdn.shopify.com/s/files/1/0411/9855/1205/files/NikeSBLSEOCSkateT-Shirt-RoyalBlueFront_1197x1197_10f38470-758e-4a1e-b80c-86e0ceec1dd0.webp?v=1778435406",
    "url": "https://theoryskate.com/products/nike-sb-skate-t-shirt-blue?variant=47805807689915",
-   "also_at": []
-  },
-  {
-   "id": "blueflowers.com:11163324252327",
-   "store": "Blue Flowers",
-   "title": "Glow In The Dark Tee (Black)",
-   "vendor": "Anti Social Social Club",
-   "price": 45.0,
-   "was": 70.0,
-   "off": 36,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/glow-in-the-dark-tee-black-b_cf941f69-60e0-41c8-bf85-8655122000fd.jpg?v=1788140451",
-   "url": "https://blueflowers.com/products/glow-in-the-dark-tee-black?variant=51276802916519",
    "also_at": []
   },
   {
@@ -2838,6 +3168,18 @@
    "also_at": []
   },
   {
+   "id": "wearecivil.com:10066767675680",
+   "store": "Civil",
+   "title": "Polar Sacrifice 2 Tee - Black",
+   "vendor": "Polar",
+   "price": 34.99,
+   "was": 55.0,
+   "off": 36,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/polarsacrificetee1.jpg?v=1759349638",
+   "url": "https://wearecivil.com/products/polar-sacrifice2-tee-black?variant=50768021225760",
+   "also_at": []
+  },
+  {
    "id": "www.furnaceskate.com:7246815920312",
    "store": "Furnace",
    "title": "Nightlife Tee",
@@ -2847,6 +3189,18 @@
    "off": 35,
    "image": "https://cdn.shopify.com/s/files/1/0376/9217/products/nightlifeteecharcoal_1512x_b272188f-ae26-4cc5-8100-d776c1750364.jpg?v=1672508859",
    "url": "https://www.furnaceskate.com/products/nightlife-tee-grey?variant=42027558994104",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11076272488615",
+   "store": "Blue Flowers",
+   "title": "S/S Archive T-Shirt (Black)",
+   "vendor": "Carhartt WIP",
+   "price": 42.0,
+   "was": 65.0,
+   "off": 35,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/s-s-archive-t-shirt-black.jpg?v=1785817313",
+   "url": "https://blueflowers.com/products/s-s-archive-t-shirt-black?variant=51016054931623",
    "also_at": []
   },
   {
@@ -2955,18 +3309,6 @@
    "off": 33,
    "image": "https://cdn.shopify.com/s/files/1/1728/9265/files/Tee0226ServiceWhite.jpg?v=1770831335",
    "url": "https://shop.atlasskateboarding.com/products/cash-only-service-t-shirt?variant=42580875640928",
-   "also_at": []
-  },
-  {
-   "id": "shop.atlasskateboarding.com:7528962850912",
-   "store": "Atlas SF",
-   "title": "Butter Goods Registered T-Shirt",
-   "vendor": "Butter Goods",
-   "price": 28.0,
-   "was": 42.0,
-   "off": 33,
-   "image": "https://cdn.shopify.com/s/files/1/1728/9265/files/Tee1025RegisteredBlack.jpg?v=1761150850",
-   "url": "https://shop.atlasskateboarding.com/products/butter-goods-registered-t-shirt?variant=42361018679392",
    "also_at": []
   },
   {
@@ -3114,51 +3456,27 @@
    "also_at": []
   },
   {
-   "id": "blueflowers.com:11163323826343",
+   "id": "blueflowers.com:11181618397351",
    "store": "Blue Flowers",
-   "title": "Canceled Again Tee (Black)",
-   "vendor": "Anti Social Social Club",
-   "price": 50.0,
-   "was": 75.0,
+   "title": "Skateboarding Camo Logo Tee (Orbit Grey)",
+   "vendor": "adidas",
+   "price": 20.0,
+   "was": 30.0,
    "off": 33,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/canceled-again-tee-black-f_f72510b8-05df-4a2f-a6bc-721fdec34e8f.jpg?v=1788140240",
-   "url": "https://blueflowers.com/products/canceled-again-tee-black?variant=51276800360615",
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/skateboarding-camo-logo-tee-orbit-grey-b.jpg?v=1789915909",
+   "url": "https://blueflowers.com/products/skateboarding-camo-logo-tee-orbit-grey?variant=51360418332839",
    "also_at": []
   },
   {
-   "id": "blueflowers.com:11163323957415",
+   "id": "blueflowers.com:11181618364583",
    "store": "Blue Flowers",
-   "title": "Weathered Mind Games Tee (Black)",
-   "vendor": "Anti Social Social Club",
-   "price": 50.0,
-   "was": 75.0,
+   "title": "Skateboarding Camo Logo Tee (Black)",
+   "vendor": "adidas",
+   "price": 20.0,
+   "was": 30.0,
    "off": 33,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/weathered-mind-games-tee-black-b_36b45a8e-8310-4b81-84ec-d3cf3616a9a7.jpg?v=1788140298",
-   "url": "https://blueflowers.com/products/weathered-mind-games-tee-black?variant=51276800917671",
-   "also_at": []
-  },
-  {
-   "id": "blueflowers.com:11163323891879",
-   "store": "Blue Flowers",
-   "title": "Weathered Mind Games Tee (White)",
-   "vendor": "Anti Social Social Club",
-   "price": 50.0,
-   "was": 75.0,
-   "off": 33,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/weathered-mind-games-tee-white-b_98da3f4e-40b1-4026-8967-2b438b1f67a5.jpg?v=1788140267",
-   "url": "https://blueflowers.com/products/weathered-mind-games-tee-white?variant=51276800753831",
-   "also_at": []
-  },
-  {
-   "id": "blueflowers.com:9572079272103",
-   "store": "Blue Flowers",
-   "title": "Stuck On You S/S Tee (Lilac Chalk)",
-   "vendor": "HUF",
-   "price": 24.0,
-   "was": 36.0,
-   "off": 33,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/stuck-on-you-s-s-tee-lilac-chalk-f.jpg?v=1777742706",
-   "url": "https://blueflowers.com/products/stuck-on-you-s-s-tee-lilac-chalk?variant=49269120139431",
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/skateboarding-camo-logo-tee-black-b.jpg?v=1789915885",
+   "url": "https://blueflowers.com/products/skateboarding-camo-logo-tee-black?variant=51360418201767",
    "also_at": []
   },
   {
@@ -3318,18 +3636,6 @@
    "also_at": []
   },
   {
-   "id": "www.plaskateboarding.com:8375072260254",
-   "store": "PLA Skate",
-   "title": "THRASHER SHADOW MAG LOGO TEE - BLACK",
-   "vendor": "Thrasher",
-   "price": 19.0,
-   "was": 28.0,
-   "off": 32,
-   "image": "https://cdn.shopify.com/s/files/1/0736/4771/files/thrasher-shadow-mag-logo-tee-black.jpg?v=1753383665",
-   "url": "https://www.plaskateboarding.com/products/thrasher-shadow-mag-logo-tee-black?variant=45816541315230",
-   "also_at": []
-  },
-  {
    "id": "www.plaskateboarding.com:8372383252638",
    "store": "PLA Skate",
    "title": "CASH ONLY METRO TEE - WHITE",
@@ -3375,18 +3681,6 @@
    "off": 32,
    "image": "https://cdn.shopify.com/s/files/1/0563/1361/files/3-20-26-SatisfyAuraliteShirtGrey-1.jpg?v=1776195518",
    "url": "https://thepremierstore.com/products/womens-auralite-pleated-t-shirt?variant=43760138125377",
-   "also_at": []
-  },
-  {
-   "id": "blueflowers.com:10200802033831",
-   "store": "Blue Flowers",
-   "title": "Glo Dime Sun T-Shirt (White)",
-   "vendor": "Dime",
-   "price": 28.0,
-   "was": 41.0,
-   "off": 32,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/glo-dime-sun-t-shirt-white-f.jpg?v=1779664636",
-   "url": "https://blueflowers.com/products/glo-dime-sun-t-shirt-white?variant=49970191106215",
    "also_at": []
   },
   {
@@ -3717,18 +4011,6 @@
    "also_at": []
   },
   {
-   "id": "www.plaskateboarding.com:8258222522526",
-   "store": "PLA Skate",
-   "title": "HUF D ZONE TEE - BLACK",
-   "vendor": "Huf",
-   "price": 25.0,
-   "was": 36.0,
-   "off": 31,
-   "image": "https://cdn.shopify.com/s/files/1/0736/4771/files/huf-d-zone-tee-black.jpg?v=1746143766",
-   "url": "https://www.plaskateboarding.com/products/huf-d-zone-tee-black?variant=45387956486302",
-   "also_at": []
-  },
-  {
    "id": "www.plaskateboarding.com:8150556180638",
    "store": "PLA Skate",
    "title": "FROG NOTHING IS WORKING TEE - SILVER",
@@ -3741,15 +4023,39 @@
    "also_at": []
   },
   {
-   "id": "blueflowers.com:11047642857639",
+   "id": "blueflowers.com:11180728680615",
    "store": "Blue Flowers",
-   "title": "Inside Job T-Shirt (Tie-Dye)",
-   "vendor": "Pleasures",
-   "price": 38.0,
-   "was": 55.0,
+   "title": "S/S 1989 Winners T-Shirt",
+   "vendor": "Carhartt WIP",
+   "price": 45.0,
+   "was": 65.0,
    "off": 31,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/inside-job-t-shirt-tie-dye.jpg?v=1782159050",
-   "url": "https://blueflowers.com/products/inside-job-t-shirt-tie-dye?variant=50902365667495",
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/1989-winners-sweat-white-f.jpg?v=1792893370",
+   "url": "https://blueflowers.com/products/s-s-1989-winners-t-shirt?variant=51358058315943",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11180724256935",
+   "store": "Blue Flowers",
+   "title": "S/S Slingshot T-Shirt",
+   "vendor": "Carhartt WIP",
+   "price": 45.0,
+   "was": 65.0,
+   "off": 31,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/s-s-slingshot-t-shirt-f.jpg?v=1791162979",
+   "url": "https://blueflowers.com/products/s-s-slingshot-t-shirt?variant=51358025679015",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11180722127015",
+   "store": "Blue Flowers",
+   "title": "S/S Grape Picker T-Shirt",
+   "vendor": "Carhartt WIP",
+   "price": 45.0,
+   "was": 65.0,
+   "off": 31,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/s-s-grape-picker-t-shirt-b.jpg?v=1791163512",
+   "url": "https://blueflowers.com/products/s-s-grape-picker-t-shirt?variant=51358017880231",
    "also_at": []
   },
   {
@@ -4272,6 +4578,20 @@
    "also_at": []
   },
   {
+   "id": "www.drifthouse.com:9583878603007",
+   "store": "Drifthouse",
+   "title": "Argentina x Thrasher Tee",
+   "vendor": "adidas Skateboarding",
+   "price": 27.99,
+   "was": 40.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0619/5347/4815/files/KX4544_1_APPAREL_Photography_FrontCenterView_white.jpg?v=1784571815",
+   "url": "https://www.drifthouse.com/products/adidas-argentina-x-thrasher-tee-core-white?variant=48859208220927",
+   "also_at": [
+    "Drifthouse"
+   ]
+  },
+  {
    "id": "www.homeskateshop.com:15592703885597",
    "store": "Home",
    "title": "Air Force 1 Tee",
@@ -4341,6 +4661,42 @@
    "off": 30,
    "image": "https://cdn.shopify.com/s/files/1/0818/8241/5389/files/IMG_8894.jpg?v=1760647659",
    "url": "https://www.homeskateshop.com/products/koston-kickflip-tee?variant=50504269922589",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11181609910439",
+   "store": "Blue Flowers",
+   "title": "Fantasy Rocker Tee (Black)",
+   "vendor": "Born X Raised",
+   "price": 35.0,
+   "was": 50.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/fantasy-rocker-tee-black-b.jpg?v=1791166132",
+   "url": "https://blueflowers.com/products/fantasy-rocker-tee-black?variant=51360384024743",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11181610008743",
+   "store": "Blue Flowers",
+   "title": "Puppy Rocker Tee (Black)",
+   "vendor": "Born X Raised",
+   "price": 35.0,
+   "was": 50.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/puppy-rocker-tee-black-b.jpg?v=1789912109",
+   "url": "https://blueflowers.com/products/puppy-rocker-tee-black?variant=51360384319655",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11181609975975",
+   "store": "Blue Flowers",
+   "title": "Puppy Rocker Tee (White)",
+   "vendor": "Born X Raised",
+   "price": 35.0,
+   "was": 50.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/puppy-rocker-tee-white-b.jpg?v=1789912081",
+   "url": "https://blueflowers.com/products/puppy-rocker-tee-white?variant=51360384221351",
    "also_at": []
   },
   {
@@ -4445,18 +4801,6 @@
    "also_at": [
     "Extra Butter"
    ]
-  },
-  {
-   "id": "extrabutterny.com:8680985362615",
-   "store": "Extra Butter",
-   "title": "L/AB c/o Off-White\u2122 Mens Off Active Tee",
-   "vendor": "L/AB c/o Off-White\u2122",
-   "price": 52.5,
-   "was": 75.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/LABF26T079-100-2.jpg?v=1793029325",
-   "url": "https://extrabutterny.com/products/off-white-mens-off-active-shortsleeve-tee-labf26t079-100?variant=48908471271607",
-   "also_at": []
   },
   {
    "id": "extrabutterny.com:8786770362551",
@@ -4723,6 +5067,20 @@
    "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/125SP262001F-1.jpg?v=1784741309",
    "url": "https://extrabutterny.com/products/fear-of-god-essentials-mens-campus-90s-short-sleeve-tee-125sp262001f?variant=48754953748663",
    "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8610621882551",
+   "store": "Extra Butter",
+   "title": "Bandit Running Womens MicroMesh Cropped Tee",
+   "vendor": "Bandit Running",
+   "price": 52.5,
+   "was": 75.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/WTCSP012SM26BB-1.jpg?v=1781904950",
+   "url": "https://extrabutterny.com/products/bandit-running-womens-micromesh-cropped-tee-wtcsp012sm26bb?variant=48618788061367",
+   "also_at": [
+    "Extra Butter"
+   ]
   },
   {
    "id": "extrabutterny.com:8530980569271",
@@ -5456,27 +5814,15 @@
    "also_at": []
   },
   {
-   "id": "blueflowers.com:11163324055719",
+   "id": "blueflowers.com:11076272193703",
    "store": "Blue Flowers",
-   "title": "Illustrated Tee (Black)",
-   "vendor": "Anti Social Social Club",
-   "price": 50.0,
-   "was": 70.0,
+   "title": "S/S Pocket T-Shirt (Shady Green)",
+   "vendor": "Carhartt WIP",
+   "price": 32.0,
+   "was": 45.0,
    "off": 29,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/illustrated-tee-black-f_f35adabd-98ff-4186-bfcd-df19cc5fb323.jpg?v=1788140359",
-   "url": "https://blueflowers.com/products/illustrated-tee-black?variant=51276801704103",
-   "also_at": []
-  },
-  {
-   "id": "blueflowers.com:11163323990183",
-   "store": "Blue Flowers",
-   "title": "Illustrated Tee (White)",
-   "vendor": "Anti Social Social Club",
-   "price": 50.0,
-   "was": 70.0,
-   "off": 29,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/illustrated-tee-white-f_974dc525-99b8-49c7-9f4a-5b3320fb59fa.jpg?v=1788140328",
-   "url": "https://blueflowers.com/products/illustrated-tee-white?variant=51276801310887",
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/s-s-pocket-t-shirt-shady-green-f.jpg?v=1785814175",
+   "url": "https://blueflowers.com/products/s-s-pocket-t-shirt-shady-green?variant=51016053784743",
    "also_at": []
   },
   {
@@ -5801,6 +6147,18 @@
    "off": 26,
    "image": "https://cdn.shopify.com/s/files/1/0411/9855/1205/products/25235_1600x_b68c017d-e658-4fd4-8bd0-251ab81017d0.jpg?v=1671384404",
    "url": "https://theoryskate.com/products/copy-of-bronze-56k-rise-and-shine-t-shirt-black?variant=44141347897531",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11138185429159",
+   "store": "Blue Flowers",
+   "title": "Lazy Calm Tee (Brown)",
+   "vendor": "Butter Goods",
+   "price": 28.0,
+   "was": 38.0,
+   "off": 26,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/lazy-calm-tee-brown-f.jpg?v=1786711586",
+   "url": "https://blueflowers.com/products/lazy-calm-tee-brown?variant=51205400592551",
    "also_at": []
   },
   {
@@ -6164,30 +6522,6 @@
    "also_at": []
   },
   {
-   "id": "blueflowers.com:11163324186791",
-   "store": "Blue Flowers",
-   "title": "Embroidered Rose Kkotch Tee (White)",
-   "vendor": "Anti Social Social Club",
-   "price": 65.0,
-   "was": 85.0,
-   "off": 24,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/embroidered-rose-kkotch-tee-white-b_a3f97014-aa99-48eb-ae02-5212509c6fa2.jpg?v=1788140419",
-   "url": "https://blueflowers.com/products/embroidered-rose-kkotch-tee-white?variant=51276802490535",
-   "also_at": []
-  },
-  {
-   "id": "blueflowers.com:11163324121255",
-   "store": "Blue Flowers",
-   "title": "Embroidered Rose Kkotch Tee (Black)",
-   "vendor": "Anti Social Social Club",
-   "price": 65.0,
-   "was": 85.0,
-   "off": 24,
-   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/embroidered-rose-kkotch-tee-black-b_f6dac315-e6a3-4ab0-af26-5f83452ef360.jpg?v=1788140382",
-   "url": "https://blueflowers.com/products/embroidered-rose-kkotch-tee-black?variant=51276802097319",
-   "also_at": []
-  },
-  {
    "id": "wearecivil.com:15407070478624",
    "store": "Civil",
    "title": "Dime Classic Edward T-Shirt - White",
@@ -6320,18 +6654,6 @@
    "also_at": []
   },
   {
-   "id": "wearecivil.com:10295718281504",
-   "store": "Civil",
-   "title": "Dark Seas Foremost Tee - Heather Military Green",
-   "vendor": "Dark Seas",
-   "price": 23.99,
-   "was": 31.0,
-   "off": 23,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/305100060_MILG_1.jpg?v=1777477749",
-   "url": "https://wearecivil.com/products/dark-seas-foremost-tee-heather-military-green?variant=51536163766560",
-   "also_at": []
-  },
-  {
    "id": "wearecivil.com:10233526321440",
    "store": "Civil",
    "title": "Adidas Kogan Logo Tee - Preloved Blue",
@@ -6440,15 +6762,15 @@
    "also_at": []
   },
   {
-   "id": "www.drifthouse.com:9583878603007",
+   "id": "www.drifthouse.com:9625548423423",
    "store": "Drifthouse",
-   "title": "Argentina x Thrasher Tee",
-   "vendor": "adidas Skateboarding",
-   "price": 31.99,
-   "was": 40.0,
+   "title": "Yuto Horigome Skate Tee",
+   "vendor": "Nike SB",
+   "price": 39.99,
+   "was": 50.0,
    "off": 20,
-   "image": "https://cdn.shopify.com/s/files/1/0619/5347/4815/files/KX4544_1_APPAREL_Photography_FrontCenterView_white.jpg?v=1784571815",
-   "url": "https://www.drifthouse.com/products/adidas-argentina-x-thrasher-tee-core-white?variant=48859208220927",
+   "image": "https://cdn.shopify.com/s/files/1/0619/5347/4815/files/AURORA_IM4432-010_PHSYM001-2000.jpg?v=1786462884",
+   "url": "https://www.drifthouse.com/products/nike-sb-yuto-horigome-skate-tee-black?variant=48991576326399",
    "also_at": [
     "Drifthouse"
    ]
@@ -6597,6 +6919,30 @@
    "off": 19,
    "image": "https://cdn.shopify.com/s/files/1/0563/1361/files/limosinewholehodtshirtorange.jpg?v=1760725626",
    "url": "https://thepremierstore.com/products/whole-hog-t-shirt?variant=42956075630657",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11153630888103",
+   "store": "Blue Flowers",
+   "title": "Grid T-Shirt (Plum Gray)",
+   "vendor": "Dime",
+   "price": 34.0,
+   "was": 42.0,
+   "off": 19,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/grid-t-shirt-plum-gray-b.jpg?v=1787783150",
+   "url": "https://blueflowers.com/products/grid-t-shirt-plum-gray?variant=51246158381223",
+   "also_at": []
+  },
+  {
+   "id": "blueflowers.com:11153630986407",
+   "store": "Blue Flowers",
+   "title": "Classic Small Logo T-Shirt (Navy)",
+   "vendor": "Dime",
+   "price": 34.0,
+   "was": 42.0,
+   "off": 19,
+   "image": "https://cdn.shopify.com/s/files/1/0611/1956/1895/files/classic-small-logo-t-shirt-navy-f.jpg?v=1787783478",
+   "url": "https://blueflowers.com/products/classic-small-logo-t-shirt-navy?variant=51246158676135",
    "also_at": []
   },
   {
