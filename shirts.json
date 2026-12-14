@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T02:10:52+00:00",
- "count": 600,
+ "generated": "2026-12-14T02:06:32+00:00",
+ "count": 597,
  "stores_ok": [
   "Cowtown",
   "Garage Skateshop",
@@ -685,18 +685,6 @@
    "off": 50,
    "image": "https://cdn.shopify.com/s/files/1/0403/9344/1440/files/BUTTERSMUGTEEWHT-1.jpg?v=1750195390",
    "url": "https://garageskateshop.com/products/smug-s-s-t-shirt-white?variant=52560871784608",
-   "also_at": []
-  },
-  {
-   "id": "garageskateshop.com:15109425070240",
-   "store": "Garage Skateshop",
-   "title": "Rat Logo S/S T-Shirt - Black",
-   "vendor": "Butter Goods",
-   "price": 19.0,
-   "was": 38.0,
-   "off": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0403/9344/1440/files/BUTTERRATLOGOTEE-1.jpg?v=1750194910",
-   "url": "https://garageskateshop.com/products/rat-logo-s-s-t-shirt-black?variant=52560870015136",
    "also_at": []
   },
   {
@@ -2962,6 +2950,18 @@
    "also_at": []
   },
   {
+   "id": "wearecivil.com:9836690997536",
+   "store": "Civil",
+   "title": "Theories Rasputin Tee - Mocha",
+   "vendor": "Theories of Atlantis",
+   "price": 19.99,
+   "was": 32.0,
+   "off": 38,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/THEORIES-RASPUTIN-TEE-MOCHA-BACK.png?v=1741193715",
+   "url": "https://wearecivil.com/products/theories-rasputin-tee-mocha?variant=49946856259872",
+   "also_at": []
+  },
+  {
    "id": "wearecivil.com:9157921472800",
    "store": "Civil",
    "title": "Theories Rasputin Tee",
@@ -3261,6 +3261,30 @@
    "off": 34,
    "image": "https://cdn.shopify.com/s/files/1/0279/0889/8860/files/DontBelieveWhite_1512x_5fb2c26f-a0e3-46e6-bb7d-fabc55f20a19.webp?v=1780597065",
    "url": "https://rosestreetskateshop.com/products/frog-i-dont-believe-you-tee-white?variant=46622839570631",
+   "also_at": []
+  },
+  {
+   "id": "familiaskate.com:10696265531704",
+   "store": "Familia",
+   "title": "LATE NIGHT STARS LNS LOGO TEE (FINAL SALE)",
+   "vendor": "LATE NIGHT STARS",
+   "price": 25.0,
+   "was": 38.0,
+   "off": 34,
+   "image": "https://cdn.shopify.com/s/files/1/0670/4513/0552/files/LNS-LOGO.jpg?v=1779296775",
+   "url": "https://familiaskate.com/products/lns-logo-tee?variant=52378002817336",
+   "also_at": []
+  },
+  {
+   "id": "wearecivil.com:10235038236960",
+   "store": "Civil",
+   "title": "Passport Brass Tee - Black",
+   "vendor": "Pass-Port",
+   "price": 24.99,
+   "was": 38.0,
+   "off": 34,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/0000s_0112_BRASS_TEE_BLACK.jpg?v=1773423131",
+   "url": "https://wearecivil.com/products/passport-brass-tee-black?variant=51341336183072",
    "also_at": []
   },
   {
@@ -3684,6 +3708,18 @@
    "also_at": []
   },
   {
+   "id": "wearecivil.com:10311751139616",
+   "store": "Civil",
+   "title": "Butter Basic Tee - Washed Black",
+   "vendor": "Butter Goods",
+   "price": 29.99,
+   "was": 44.0,
+   "off": 32,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/BasicTeeWashedBlack1.jpg?v=1778607681",
+   "url": "https://wearecivil.com/products/butter-basic-tee-washed-black?variant=51604574929184",
+   "also_at": []
+  },
+  {
    "id": "wearecivil.com:10070421700896",
    "store": "Civil",
    "title": "Dark Seas Eternal Tee - Balsam Green",
@@ -4071,6 +4107,18 @@
    "also_at": []
   },
   {
+   "id": "wearecivil.com:9951321981216",
+   "store": "Civil",
+   "title": "Theories Power of the Mind Tee - Olive",
+   "vendor": "Theories of Atlantis",
+   "price": 24.99,
+   "was": 36.0,
+   "off": 31,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/THEORIES-POWER-OF-THE-MIND-TEE-OLIVE-FRONT.jpg?v=1748021082",
+   "url": "https://wearecivil.com/products/theories-power-of-the-mind-tee-olive?variant=50199244243232",
+   "also_at": []
+  },
+  {
    "id": "wearecivil.com:9940200030496",
    "store": "Civil",
    "title": "GX1000 Dystopia Gas Mask Tee - Black",
@@ -4395,18 +4443,6 @@
    "off": 30,
    "image": "https://cdn.shopify.com/s/files/1/0925/6504/files/april-3000-tee-beige-impact-skate-1.jpg?v=1785177011",
    "url": "https://www.impactskateshop.com/products/april-3000-tee-beige?variant=42796528304303",
-   "also_at": []
-  },
-  {
-   "id": "innercityskate.com:9582868201751",
-   "store": "Innercity",
-   "title": "Nike SB Max90 Striped T-Shirt",
-   "vendor": "Nike SB",
-   "price": 34.99,
-   "was": 49.99,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/screenshot2024-07-17at11940pm.png?v=1731300397",
-   "url": "https://innercityskate.com/products/nike-sb-max90-skate-t-shirt?variant=49401505775895",
    "also_at": []
   },
   {
@@ -6210,18 +6246,6 @@
    "also_at": []
   },
   {
-   "id": "wearecivil.com:10235038236960",
-   "store": "Civil",
-   "title": "Passport Brass Tee - Black",
-   "vendor": "Pass-Port",
-   "price": 27.99,
-   "was": 38.0,
-   "off": 26,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/0000s_0112_BRASS_TEE_BLACK.jpg?v=1773423131",
-   "url": "https://wearecivil.com/products/passport-brass-tee-black?variant=51341336183072",
-   "also_at": []
-  },
-  {
    "id": "wearecivil.com:9693092872480",
    "store": "Civil",
    "title": "Volcom Cylinderz Tee - Dark Earth",
@@ -6366,18 +6390,6 @@
    "also_at": []
   },
   {
-   "id": "wearecivil.com:10311751139616",
-   "store": "Civil",
-   "title": "Butter Basic Tee - Washed Black",
-   "vendor": "Butter Goods",
-   "price": 32.99,
-   "was": 44.0,
-   "off": 25,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/BasicTeeWashedBlack1.jpg?v=1778607681",
-   "url": "https://wearecivil.com/products/butter-basic-tee-washed-black?variant=51604574929184",
-   "also_at": []
-  },
-  {
    "id": "wearecivil.com:10307419537696",
    "store": "Civil",
    "title": "GX1000 Money Bunny Tee - Cucumber",
@@ -6399,6 +6411,18 @@
    "off": 25,
    "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/GX1000SU26Tee8Front.jpg?v=1778167791",
    "url": "https://wearecivil.com/products/gx1000-money-bunny-tee-black?variant=51590252101920",
+   "also_at": []
+  },
+  {
+   "id": "wearecivil.com:10233437880608",
+   "store": "Civil",
+   "title": "Theories Mystic Advisor Garment Dyed Tee - Washed Navy",
+   "vendor": "Theories of Atlantis",
+   "price": 29.99,
+   "was": 40.0,
+   "off": 25,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/THEORIES-MYSTIC-ADVISOR-GARMENT-DYED-TEE-WASHED-NAVY-BACK.jpg?v=1773767383",
+   "url": "https://wearecivil.com/products/theories-mystic-advisor-garment-dyed-tee-washed-navy?variant=51332848320800",
    "also_at": []
   },
   {
@@ -6447,30 +6471,6 @@
    "off": 25,
    "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/23A352524_PTK_OM-Fcopy.jpg?v=1749494610",
    "url": "https://wearecivil.com/products/rvca-frond-script-ss-pirate-black?variant=50275552231712",
-   "also_at": []
-  },
-  {
-   "id": "wearecivil.com:9951321981216",
-   "store": "Civil",
-   "title": "Theories Power of the Mind Tee - Olive",
-   "vendor": "Theories of Atlantis",
-   "price": 26.99,
-   "was": 36.0,
-   "off": 25,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/THEORIES-POWER-OF-THE-MIND-TEE-OLIVE-FRONT.jpg?v=1748021082",
-   "url": "https://wearecivil.com/products/theories-power-of-the-mind-tee-olive?variant=50199244243232",
-   "also_at": []
-  },
-  {
-   "id": "wearecivil.com:9836690997536",
-   "store": "Civil",
-   "title": "Theories Rasputin Tee - Mocha",
-   "vendor": "Theories of Atlantis",
-   "price": 23.99,
-   "was": 32.0,
-   "off": 25,
-   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/THEORIES-RASPUTIN-TEE-MOCHA-BACK.png?v=1741193715",
-   "url": "https://wearecivil.com/products/theories-rasputin-tee-mocha?variant=49946856259872",
    "also_at": []
   },
   {
@@ -6860,18 +6860,6 @@
    "also_at": []
   },
   {
-   "id": "innercityskate.com:9667525935383",
-   "store": "Innercity",
-   "title": "Dime Classic Small Logo T-Shirt",
-   "vendor": "Dime",
-   "price": 34.99,
-   "was": 42.99,
-   "off": 19,
-   "image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/TSHIRTS_FA24_CLASSICSMALL_BLACK.jpg?v=1726444937",
-   "url": "https://innercityskate.com/products/dime-classic-small-logo-t-shirt?variant=49625886261527",
-   "also_at": []
-  },
-  {
    "id": "www.drifthouse.com:9656614846719",
    "store": "Drifthouse",
    "title": "Classic Plastic Tee",
@@ -6982,18 +6970,6 @@
    "also_at": []
   },
   {
-   "id": "slcth.shop:10172853420338",
-   "store": "Select",
-   "title": "DGK Shirt Plush Red",
-   "vendor": "DGK",
-   "price": 23.0,
-   "was": 28.0,
-   "off": 18,
-   "image": "https://cdn.shopify.com/s/files/1/0105/9284/5871/files/DGK-Shirt-Plush-Red-1.png?v=1777393083",
-   "url": "https://slcth.shop/products/dgk-plush-ss-red?variant=51108662640946",
-   "also_at": []
-  },
-  {
    "id": "slcth.shop:10097595187506",
    "store": "Select",
    "title": "Spitfire Shirt OG Classic Fill Red",
@@ -7039,6 +7015,30 @@
    "off": 17,
    "image": "https://cdn.shopify.com/s/files/1/0028/6756/0494/files/New_Deal_-_Siamese_Premium_Tee_Black.jpg?v=1783107673",
    "url": "https://www.303boards.com/products/new-deal-siamese-premium-tee-black?variant=44115721945153",
+   "also_at": []
+  },
+  {
+   "id": "wearecivil.com:10233437585696",
+   "store": "Civil",
+   "title": "Theories Mixtape Tee - White",
+   "vendor": "Theories of Atlantis",
+   "price": 29.99,
+   "was": 36.0,
+   "off": 17,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/THEORIES-MIXTAPE-TEE-WHITE-FRONT.jpg?v=1773767304",
+   "url": "https://wearecivil.com/products/theories-mixtape-tee-white?variant=51332846879008",
+   "also_at": []
+  },
+  {
+   "id": "wearecivil.com:10131752878368",
+   "store": "Civil",
+   "title": "Theories Morning Star Tee - White",
+   "vendor": "Theories of Atlantis",
+   "price": 29.99,
+   "was": 36.0,
+   "off": 17,
+   "image": "https://cdn.shopify.com/s/files/1/0774/2393/5776/files/THEORIES-MORNING-STAR-TEE-WHITE-BACK.webp?v=1766441149",
+   "url": "https://wearecivil.com/products/theories-morning-star-tee-white?variant=50985754460448",
    "also_at": []
   },
   {
@@ -7291,44 +7291,6 @@
    "off": 11,
    "image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/ScreenShot2025-06-24at6.05.21PM.png?v=1750813690",
    "url": "https://innercityskate.com/products/nike-sb-max-90-oc-court-t-shirt?variant=50645916451095",
-   "also_at": []
-  },
-  {
-   "id": "innercityskate.com:8441437159703",
-   "store": "Innercity",
-   "title": "Nike SB Logo T-Shirt",
-   "vendor": "Nike SB",
-   "price": 39.99,
-   "was": 44.99,
-   "off": 11,
-   "image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/ScreenShot2023-07-08at12.53.36PM.png?v=1688860091",
-   "url": "https://innercityskate.com/products/nike-sb-tee-oversized-logo?variant=45666809315607",
-   "also_at": []
-  },
-  {
-   "id": "innercityskate.com:8441423855895",
-   "store": "Innercity",
-   "title": "Nike SB Small Logo T-Shirt",
-   "vendor": "Nike SB",
-   "price": 39.99,
-   "was": 44.99,
-   "off": 11,
-   "image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/ScreenShot2023-07-08at12.40.21PM.png?v=1688860076",
-   "url": "https://innercityskate.com/products/nike-sb-tee?variant=45666717892887",
-   "also_at": [
-    "Innercity"
-   ]
-  },
-  {
-   "id": "innercityskate.com:9582879768855",
-   "store": "Innercity",
-   "title": "NIke SB Max90 T-Shirt",
-   "vendor": "Nike SB",
-   "price": 39.99,
-   "was": 44.99,
-   "off": 11,
-   "image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/screenshot2024-07-17at12907pm.png?v=1731300392",
-   "url": "https://innercityskate.com/products/nike-sb-max90-skate-t-shirt-1?variant=49412715774231",
    "also_at": []
   },
   {
