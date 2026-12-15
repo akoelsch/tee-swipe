@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T02:06:32+00:00",
+ "generated": "2026-12-15T07:51:22+00:00",
  "count": 597,
  "stores_ok": [
   "Cowtown",
@@ -275,18 +275,6 @@
    "off": 60,
    "image": "https://cdn.shopify.com/s/files/1/0670/4513/0552/files/METALWOOD-FREE.jpg?v=1774931047",
    "url": "https://familiaskate.com/products/free-metalwood-tee?variant=52011808096568",
-   "also_at": []
-  },
-  {
-   "id": "extrabutterny.com:8458468458679",
-   "store": "Extra Butter",
-   "title": "Dr\u00f4le de Monsieur Mens Slogan Calligraphy Tee",
-   "vendor": "Dr\u00f4le de Monsieur",
-   "price": 56.0,
-   "was": 140.0,
-   "off": 60,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/K-TS209-CO002-LBE-1.jpg?v=1777501008",
-   "url": "https://extrabutterny.com/products/drole-de-monsieur-mens-slogan-calligraphy-tee-k-ts209-co002-lbe?variant=46968858575031",
    "also_at": []
   },
   {
@@ -4959,18 +4947,6 @@
    "also_at": []
   },
   {
-   "id": "extrabutterny.com:8709229379767",
-   "store": "Extra Butter",
-   "title": "Jungles Mens I'm Sorry Tee",
-   "vendor": "Jungles",
-   "price": 49.0,
-   "was": 70.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/SS-SRY-BLK-1.jpg?v=1789419585",
-   "url": "https://extrabutterny.com/products/jungles-mens-im-sorry-tee-ss-sry-blk?variant=48988542009527",
-   "also_at": []
-  },
-  {
    "id": "extrabutterny.com:8688067707063",
    "store": "Extra Butter",
    "title": "Alex Zono Mens Dancer Raglan Tee",
@@ -5081,18 +5057,6 @@
    "also_at": []
   },
   {
-   "id": "extrabutterny.com:8622722449591",
-   "store": "Extra Butter",
-   "title": "Fear of God ESSENTIALS Mens Signature 90's Short Sleeve Tee",
-   "vendor": "Fear of God ESSENTIALS",
-   "price": 52.5,
-   "was": 75.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/125SP264592F-1.jpg?v=1784746478",
-   "url": "https://extrabutterny.com/products/fear-of-god-essentials-mens-signature-90s-short-sleeve-tee-125sp264592f?variant=48754954862775",
-   "also_at": []
-  },
-  {
    "id": "extrabutterny.com:8622722154679",
    "store": "Extra Butter",
    "title": "Fear of God ESSENTIALS Mens Campus 90's Short Sleeve Tee",
@@ -5103,20 +5067,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/125SP262001F-1.jpg?v=1784741309",
    "url": "https://extrabutterny.com/products/fear-of-god-essentials-mens-campus-90s-short-sleeve-tee-125sp262001f?variant=48754953748663",
    "also_at": []
-  },
-  {
-   "id": "extrabutterny.com:8610621882551",
-   "store": "Extra Butter",
-   "title": "Bandit Running Womens MicroMesh Cropped Tee",
-   "vendor": "Bandit Running",
-   "price": 52.5,
-   "was": 75.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/WTCSP012SM26BB-1.jpg?v=1781904950",
-   "url": "https://extrabutterny.com/products/bandit-running-womens-micromesh-cropped-tee-wtcsp012sm26bb?variant=48618788061367",
-   "also_at": [
-    "Extra Butter"
-   ]
   },
   {
    "id": "extrabutterny.com:8530980569271",
@@ -5197,18 +5147,6 @@
    "also_at": [
     "Extra Butter"
    ]
-  },
-  {
-   "id": "extrabutterny.com:8314663731383",
-   "store": "Extra Butter",
-   "title": "Fear of God ESSENTIALS Mens Classic Short Sleeve Tee",
-   "vendor": "Fear of God ESSENTIALS",
-   "price": 49.0,
-   "was": 70.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/125HO254192F-1.jpg?v=1767021690",
-   "url": "https://extrabutterny.com/products/fear-of-god-essentials-mens-classic-short-sleeve-tee-125ho254192f?variant=45533505913015",
-   "also_at": []
   },
   {
    "id": "thisskateshop.com:8115642269941",
@@ -6788,6 +6726,42 @@
    "also_at": []
   },
   {
+   "id": "extrabutterny.com:8706940862647",
+   "store": "Extra Butter",
+   "title": "VANDYTHEPINK Mens Vandy & Friends Tee",
+   "vendor": "VANDYTHEPINK",
+   "price": 48.0,
+   "was": 60.0,
+   "off": 20,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/VD1113-101-WHT-1.jpg?v=1793979338",
+   "url": "https://extrabutterny.com/products/vandythepink-mens-vandy-friends-tee-vd1113-101-wht?variant=48980632469687",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8706940928183",
+   "store": "Extra Butter",
+   "title": "VANDYTHEPINK Mens Flower Buckle Design Studio Tee",
+   "vendor": "VANDYTHEPINK",
+   "price": 48.0,
+   "was": 60.0,
+   "off": 20,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/VD1111-101-WHT-1.jpg?v=1793924578",
+   "url": "https://extrabutterny.com/products/vandythepink-mens-flower-buckle-design-studio-tee-vd1111-101-wht?variant=48980632895671",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8706940829879",
+   "store": "Extra Butter",
+   "title": "VANDYTHEPINK Mens TKO Tee",
+   "vendor": "VANDYTHEPINK",
+   "price": 48.0,
+   "was": 60.0,
+   "off": 20,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/VD1112-101-WHT-1.jpg?v=1793977449",
+   "url": "https://extrabutterny.com/products/vandythepink-mens-tko-tee-vd1112-101-wht?variant=48980632600759",
+   "also_at": []
+  },
+  {
    "id": "slcth.shop:10172853059890",
    "store": "Select",
    "title": "Birdhouse Shirt Pro Black",
@@ -6857,18 +6831,6 @@
    "off": 19,
    "image": "https://cdn.shopify.com/s/files/1/0098/6716/5762/files/TSHIRTS_FA24_WINNER_BLACK.jpg?v=1726443233",
    "url": "https://innercityskate.com/products/dime-winner-t-shirt?variant=49625942982935",
-   "also_at": []
-  },
-  {
-   "id": "www.drifthouse.com:9656614846719",
-   "store": "Drifthouse",
-   "title": "Classic Plastic Tee",
-   "vendor": "Dime",
-   "price": 38.99,
-   "was": 48.0,
-   "off": 19,
-   "image": "https://cdn.shopify.com/s/files/1/0619/5347/4815/files/TSHIRTS_FA26D1_PLASTIC_ASH_PRODUCT.webp?v=1787859366",
-   "url": "https://www.drifthouse.com/products/dime-classic-plastic-tee-ash?variant=49109414412543",
    "also_at": []
   },
   {
@@ -7270,6 +7232,18 @@
    "also_at": []
   },
   {
+   "id": "slcth.shop:10098456985906",
+   "store": "Select",
+   "title": "Thrasher Shirt Skate & Destroy White",
+   "vendor": "Thrasher",
+   "price": 28.0,
+   "was": 32.0,
+   "off": 12,
+   "image": "https://cdn.shopify.com/s/files/1/0105/9284/5871/files/Thrasher-Shirt-Skate-_-Destroy-White.webp?v=1769705957",
+   "url": "https://slcth.shop/products/thrasher-skate-destroy-ss-white?variant=50877567598898",
+   "also_at": []
+  },
+  {
    "id": "innercityskate.com:10274034843927",
    "store": "Innercity",
    "title": "Nike SB Muni Bus Pass T-Shirt",
@@ -7303,6 +7277,30 @@
    "off": 11,
    "image": "https://cdn.shopify.com/s/files/1/0105/9284/5871/files/Spitfire-Shirt-Arson-Dept-Navy.webp?v=1769560083",
    "url": "https://slcth.shop/products/spitfire-arson-dept-ss-navy-gold?variant=50873201164594",
+   "also_at": []
+  },
+  {
+   "id": "slcth.shop:10099165593906",
+   "store": "Select",
+   "title": "Thrasher Shirt Sketch Black",
+   "vendor": "Thrasher",
+   "price": 30.0,
+   "was": 32.0,
+   "off": 6,
+   "image": "https://cdn.shopify.com/s/files/1/0105/9284/5871/files/Thrasher-Shirt-Sketch-Black-1.jpg?v=1769788761",
+   "url": "https://slcth.shop/products/thrasher-sketch-ss-black?variant=50879613042994",
+   "also_at": []
+  },
+  {
+   "id": "slcth.shop:10098457346354",
+   "store": "Select",
+   "title": "Thrasher Shirt Skategoat Grey",
+   "vendor": "Thrasher",
+   "price": 30.0,
+   "was": 32.0,
+   "off": 6,
+   "image": "https://cdn.shopify.com/s/files/1/0105/9284/5871/files/Thrasher-Shirt-Skate-Goat-Grey.jpg?v=1769706709",
+   "url": "https://slcth.shop/products/thrasher-skate-goat-ss-grey?variant=50877576544562",
    "also_at": []
   }
  ]
