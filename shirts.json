@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T04:57:34+00:00",
- "count": 595,
+ "generated": "2026-12-16T20:07:00+00:00",
+ "count": 596,
  "stores_ok": [
   "Cowtown",
   "Garage Skateshop",
@@ -2470,6 +2470,20 @@
    "also_at": []
   },
   {
+   "id": "extrabutterny.com:8836106322103",
+   "store": "Extra Butter",
+   "title": "C.P. Company Mens Jersey Short Sleeve Goggle Tee",
+   "vendor": "C.P. Company",
+   "price": 84.0,
+   "was": 140.0,
+   "off": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/RCCMTS725A-005100W-888-1.jpg?v=1792607026",
+   "url": "https://extrabutterny.com/products/cp-company-mens-shortsleeve-goggle-tee-jersey-rccmts725a-005100w-888?variant=49324965494967",
+   "also_at": [
+    "Extra Butter"
+   ]
+  },
+  {
    "id": "extrabutterny.com:8663350476983",
    "store": "Extra Butter",
    "title": "Born X Raised Mens High Highs Performance Sport Tee",
@@ -4765,20 +4779,6 @@
    "also_at": []
   },
   {
-   "id": "extrabutterny.com:8836106322103",
-   "store": "Extra Butter",
-   "title": "C.P. Company Mens Jersey Short Sleeve Goggle Tee",
-   "vendor": "C.P. Company",
-   "price": 98.0,
-   "was": 140.0,
-   "off": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/RCCMTS725A-005100W-888-1.jpg?v=1792607026",
-   "url": "https://extrabutterny.com/products/cp-company-mens-shortsleeve-goggle-tee-jersey-rccmts725a-005100w-888?variant=49324965494967",
-   "also_at": [
-    "Extra Butter"
-   ]
-  },
-  {
    "id": "extrabutterny.com:8786770362551",
    "store": "Extra Butter",
    "title": "Born X Raised Mens LLorona Tee",
@@ -4908,6 +4908,18 @@
    "off": 30,
    "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/AZ-DLAR-DANCER-BLU-1.jpg?v=1786046625",
    "url": "https://extrabutterny.com/products/alex-zono-mens-dancer-raglan-sweatshirts-az-dlar-dancer-blu?variant=48930775957687",
+   "also_at": []
+  },
+  {
+   "id": "extrabutterny.com:8731379335351",
+   "store": "Extra Butter",
+   "title": "Arc'teryx Mens Kragg SL Cotton Bird Word Shortsleeve Tee",
+   "vendor": "Arc'teryx",
+   "price": 49.0,
+   "was": 70.0,
+   "off": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0236/4333/files/X000009535-023371-1.jpg?v=1787869063",
+   "url": "https://extrabutterny.com/products/arcteryx-mens-kragg-sl-cotton-bird-word-shortsleeve-tee-x000009535-023371?variant=49049092194487",
    "also_at": []
   },
   {
